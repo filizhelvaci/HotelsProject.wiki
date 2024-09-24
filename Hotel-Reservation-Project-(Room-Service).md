@@ -23,7 +23,7 @@
 ### _Rooms All-Read_: Managing rooms from the administrator (staff) panel
 + All rooms
 ---
-## **FOR ROOM TYPE**
+## **ROOM TYPE**
 
 ### _Room Type Create_: Managing room types from the administrator (staff) panel
 + Id
@@ -55,7 +55,7 @@
 + Id
 + Name
 ---
-## **FOR ASSET**
+## **ASSET**
 
 ### _Asset Create_: Management of assets from the administrator (staff) panel ()
 + Id 
@@ -79,7 +79,7 @@
 + Price
 + Is-Default
 ---
-## **FOR ROOM TYPE ASSET**
+## **ROOM TYPE ASSET**
 
 ### _Room Type Asset Create_: Management of room type assets from the administrator (staff) panel
 + Id
