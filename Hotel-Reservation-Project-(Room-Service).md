@@ -1,5 +1,3 @@
-# ROOM MODULU
----
 ## **ROOM**
 
 ### _Room Create_: Management of rooms from the administrator (staff) panel
