@@ -31,6 +31,7 @@
 + Price
 + Person Count
 + Size
++ Description
 ### _Room Types All-Read_: Managing room types from the administrator (staff) panel
 + Room Types
 ### _Room Types One-Read_: Managing room types from the administrator (staff) panel
