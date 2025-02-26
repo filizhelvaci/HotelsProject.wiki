@@ -1,75 +1,95 @@
 # USER SERVICE 
++ In this service, detailed information of the employees, the units they work in, their starting dates, detailed information of former employees who have left the job, the units they worked in, and the dates they worked and left are kept. The units and positions in the hotel are kept.
 ---
 ## **EMPLOYEE**
-+ Stores employee and customer information.
-+ Only MANAGER and ADMIN can add employees.
++ Stores employee information.
 
-### _Employee findAll_: User information can be listed by authorized personnel
-(with filtering)
-+ Id
-+ E Mail
-+ Phone Number
+### _Employee Listing_: On this screen, employees will be listed with the fields listed below. I should be able to make a list by filtering from these fields according to Surname, Date of Birth, Position and unit of employment.
+
 + First Name
 + Last Name
-+ Address
++ E Mail
++ Phone Number
 + Birth Date
 + Gender 
-+ Nationality
++ Position
++ Department
 
-### _Employee findById_: User information can be viewed by authorized personnel
-+ Id
+### _Employee Details_: Detailed information of the employee will be displayed on this screen.
 
-### _Employee Create_: It is created for the new employee by Authorized Personnel.
-+ Id
-+ IdNumber             
-+ E Mail
-+ Phone Number
 + First Name
 + Last Name
++ Identity Number             
++ E Mail
++ Phone Number
 + Address
 + Birth Date
 + Gender 
 + Nationality
 + Salary               
-+ Position Id          
-+ Manager Id           
-+ Employment Date             
++ Position          
++ Department
++ Responsible Supervisor            
++ Start Date
 
-### _Employee Update_: Updates can be made by authorized personnel
-+ E Mail
-+ Phone Number
+### _Employee Create_: On this screen, the following information about employees is entered into the system.
+
 + First Name
 + Last Name
++ Identity Number             
++ E Mail
++ Phone Number
 + Address
 + Birth Date
 + Gender 
 + Nationality
 + Salary               
-+ Position Id          
-+ Manager Id
-+ Dismissal Date          
++ Position          
++ Manager
++ Department           
++ Start Date             
 
-### _Employee Delete_: Delete can be made by authorized personnel
-+ Id
+### _Employee UpdateById_: On this screen, the details of the employee whose ID is given are displayed and this information must be updated.
+
++ First Name
++ Last Name
++ Identity Number             
++ E Mail
++ Phone Number
++ Address
++ Birth Date
++ Gender 
++ Nationality
++ Salary               
++ Position          
++ Manager
++ Department           
++ Start Date                      
+
+### _Employee DeleteById_: The employee whose ID is given should be deleted. However, the deleted employee's information should be stored elsewhere
 
 ---
+## **OLD_EMPLOYEE**
++ Stores old_employees information.
 
-### _Old_Employees findAll_:
-+ Id
-+ IdNumber             
-+ E Mail
-+ Phone Number
+### _Old_Employees Listing_:
+
 + First Name
 + Last Name
++ Identity Number             
++ E Mail
++ Phone Number
 + Address
 + Birth Date
 + Gender 
 + Nationality
 + Salary               
-+ Position Id          
-+ Manager Id           
-+ Employment Date
-+ Dismissal Date
++ Position          
++ Manager
++ Department           
++ Start Date
++ End Date
+
 
 ---
          
