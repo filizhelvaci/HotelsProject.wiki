@@ -122,11 +122,15 @@
 + Id
 + Position Name
 + Department Name
++ Created Date
++ Created By
 
 ### _Position Update_: This service can only be called by authorized personnel.l
 + Id
 + Position Name
 + Department Name
++ Updated Date
++ Updated By
 
 ### _Position DeleteById_: This service can only be called by authorized personnel.
 
@@ -147,10 +151,14 @@
 ### _Department Create_: I should be able to add a new department from this screen
 + Id
 + Department Name
++ Created Date
++ Created By
 
 ### _Department Update_: I should be able to update the department name from this screen.
 + Id
 + Department Name
++ Updated Date
++ Updated By
 
 ### _Department DeleteById_: I should be able to delete the department from this screen
 
