@@ -32,7 +32,7 @@
 + Supervisor            
 + Start Date
 
-### _Employee Create_: On this screen, the following information about employees is entered into the system.
+### _Employee Create_: On this screen, the following information about employees is entered into the system.Every employee should have a position and every position should have a department to which it reports.
 
 + First Name
 + Last Name
@@ -47,7 +47,9 @@
 + Position          
 + Department
 + Supervisor           
-+ Start Date             
++ Start Date
++ Created Date
++ Created By             
 
 ### _Employee UpdateById_: On this screen, the details of the employee whose ID is given are displayed and this information must be updated.
 
@@ -64,7 +66,9 @@
 + Position          
 + Department
 + Supervisor           
-+ Start Date                      
++ Start Date
++ Updated Date
++ Updated By                      
 
 ### _Employee DeleteById_: The employee whose ID is given should be deleted. However, the deleted employee's information should be stored elsewhere
 
@@ -72,7 +76,7 @@
 ## **OLD_EMPLOYEE**
 + Stores old_employees information.
 
-### _Old_Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering from these fields according to Surname, Position and Department.
+### _Old_Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering from these fields according to Surname, End Date between, Position and Department.
 
 + First Name
 + Last Name
@@ -101,6 +105,8 @@
 + Last Supervisor            
 + Start Date
 + End Date
++ Created Date (Date the employee was deleted)
++ Created By (Person who deleted the employee)
 
 ---
          
@@ -122,7 +128,7 @@
 + Position Name
 + Department Name
 
-### _Position DeleteByName_: This service can only be called by authorized personnel.
+### _Position DeleteById_: This service can only be called by authorized personnel.
 
 ---
          
@@ -146,5 +152,5 @@
 + Id
 + Department Name
 
-### _Department DeleteByName_: I should be able to delete the department from this screen
+### _Department DeleteById_: I should be able to delete the department from this screen
 
