@@ -39,6 +39,10 @@
 + Birth Date
 + Gender 
 + Nationality
++ Created At
++ Created By
++ Updated At
++ Updated By
 
 **Current Job Information**
 + Salary               
@@ -68,14 +72,14 @@
 + Gender 
 + Nationality
 
-**Current Job Information**
+**New Job Information**
 + Salary               
 + Position          
 + Department
 + Supervisor           
 + Start Date             
 
-### _Employee Update_: On this screen, the employee's information is displayed and this information needs to be updated.
+### _Employee Update_: On this screen, the employee's information is displayed and this information needs to be updated.Only salary and supervisor information can be updated in the job information field. If the position and department will change - it should be created from the new job information screen
 
 **Personel Information**
 + First Name
@@ -88,33 +92,42 @@
 + Gender 
 + Nationality      
 
-**Current Job Information** (When job information is wanted to be updated, the last job information should be added to the past job information.)        
+**Current Job Information**       
 + Salary
-+ Position          
-+ Department
 + Supervisor           
-+ Start Date                     
-
-### _Employee DeleteById_: The employee whose ID is given should be deleted. However, the deleted employee's information should be stored elsewhere
+                    
+### _Employee Delete_: The employee should be deleted. However, deleted employee information must be displayed in the former employees list.
 
 ---
 ## **OLD_EMPLOYEE**
 + Stores old_employees information.
 
-### _Old_Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering from these fields according to Surname, End Date between, Position and Department.
+### _Old_Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering.
 
+ **Filtiring Fields**
++ Last Name
+  - Text Search
++ Start/End Date (Filtering to display employees who worked between 2 selected dates)
+  - Date Picker (2)
++ Position 
+  - Multi Selection
++ Department
+  - Multi Selection 
+
+ **Display Fields**
 + First Name
 + Last Name
 + E Mail
-+ Phone Number             
-+ Last Position          
-+ Last Supervisor
-+ Last Department           
++ Phone Number         
++ Position          
++ Supervisor
++ Department           
 + Start Date
 + End Date
 
 ### _Old_Employee Details_: Detailed information of the old_employee will be displayed on this screen.
 
+**Personal Information**
 + First Name
 + Last Name
 + Identity Number             
@@ -124,14 +137,15 @@
 + Birth Date
 + Gender 
 + Nationality
+
+**Past Job Information**
 + Salary               
-+ Last Position          
-+ Last Department
-+ Last Supervisor            
++ Position          
++ Department
++ Supervisor            
 + Start Date
-+ End Date
-+ Created Date (Date the employee was deleted)
-+ Created By (Person who deleted the employee)
++ Transition Date
++ End Date 
 
 ---
          
@@ -139,25 +153,22 @@
 + Each employee must have a Position and a Department affiliated with that position.
 
 ### _Position Listing_: On this screen, we should see all the positions and the department in which these positions are in a list.
-+ Id
 + Position Name
 + Department Name
-
-### _Position Create_: This service can only be called by authorized personnel.
-+ Id
-+ Position Name
-+ Department Name
-+ Created Date
++ Created At
 + Created By
-
-### _Position Update_: This service can only be called by authorized personnel.l
-+ Id
-+ Position Name
-+ Department Name
-+ Updated Date
++ Updated At
 + Updated By
 
-### _Position DeleteById_: This service can only be called by authorized personnel.
+### _Position Create_: This service can only be called by authorized personnel.
++ Position Name
++ Department Name
+
+### _Position Update_: This service can only be called by authorized personnel.l
++ Position Name
++ Department Name
+
+### _Position Delete_: This service can only be called by authorized personnel.
 
 ---
          
@@ -165,25 +176,17 @@
 + There may be more than one position under each department. However, each position should report to only one department.
 
 ### _Department Listing_: I should be able to view All Departments on this screen
-+ Id
 + Department Name
-
-### _Department Details_: I should be able to view Details of Department on this screen
-+ Id
-+ Department Name
-+ Positions
-
-### _Department Create_: I should be able to add a new department from this screen
-+ Id
-+ Department Name
-+ Created Date
++ Created At
 + Created By
-
-### _Department Update_: I should be able to update the department name from this screen.
-+ Id
-+ Department Name
-+ Updated Date
++ Updated At
 + Updated By
 
-### _Department DeleteById_: I should be able to delete the department from this screen
+### _Department Create_: I should be able to add a new department from this screen
++ Department Name
+
+### _Department Update_: I should be able to update the department name from this screen.
++ Department Name
+
+### _Department Delete_: I should be able to delete the department from this screen
 
