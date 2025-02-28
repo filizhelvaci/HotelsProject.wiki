@@ -4,8 +4,20 @@
 ## **EMPLOYEE**
 + Stores employee information.
 
-### _Employee Listing_: On this screen, employees will be listed with the fields listed below. I should be able to make a list by filtering from these fields according to Surname, Date of Birth, Position and Department.
+### _Employee Listing_: On this screen, employees will be listed with the fields listed below. I should be able to make a list by filtering by the following fields.
 
+ **Filtiring Fields**
++ Last Name
+  - Text Search
++ Birth Date
+  - Single Selection (As Years It can be None )
+  - Single Selection (As Months It can be None)
++ Position 
+  - Multi Selection
++ Department
+  - Multi Selection 
+
+ **Display Fields**
 + First Name
 + Last Name
 + E Mail
@@ -17,6 +29,7 @@
 
 ### _Employee Details_: Detailed information of the employee will be displayed on this screen.
 
+**Personel Information**
 + First Name
 + Last Name
 + Identity Number             
@@ -26,14 +39,25 @@
 + Birth Date
 + Gender 
 + Nationality
+
+**Current Job Information**
 + Salary               
 + Position          
 + Department
 + Supervisor            
 + Start Date
 
+**Past Job Information
++ Salary               
++ Position          
++ Department
++ Supervisor            
++ Start Date
++ Transition Date
+
 ### _Employee Create_: On this screen, the following information about employees is entered into the system.Every employee should have a position and every position should have a department to which it reports.
 
+**Personel Information**
 + First Name
 + Last Name
 + Identity Number             
@@ -43,16 +67,17 @@
 + Birth Date
 + Gender 
 + Nationality
+
+**Current Job Information**
 + Salary               
 + Position          
 + Department
 + Supervisor           
-+ Start Date
-+ Created Date
-+ Created By             
++ Start Date             
 
-### _Employee UpdateById_: On this screen, the details of the employee whose ID is given are displayed and this information must be updated.
+### _Employee Update_: On this screen, the employee's information is displayed and this information needs to be updated.
 
+**Personel Information**
 + First Name
 + Last Name
 + Identity Number             
@@ -61,14 +86,14 @@
 + Address
 + Birth Date
 + Gender 
-+ Nationality
-+ Salary               
++ Nationality      
+
+**Current Job Information** (When job information is wanted to be updated, the last job information should be added to the past job information.)        
++ Salary
 + Position          
 + Department
 + Supervisor           
-+ Start Date
-+ Updated Date
-+ Updated By                      
++ Start Date                     
 
 ### _Employee DeleteById_: The employee whose ID is given should be deleted. However, the deleted employee's information should be stored elsewhere
 
