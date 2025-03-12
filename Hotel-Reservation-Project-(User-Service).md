@@ -168,8 +168,6 @@
 + Position Name
 + Department Name
 
-### _Position Delete_: This service can only be called by authorized personnel.
-
 ---
          
 ## **DEPARTMENT**
@@ -188,5 +186,4 @@
 ### _Department Update_: I should be able to update the department name from this screen.
 + Department Name
 
-### _Department Delete_: I should be able to delete the department from this screen
 
