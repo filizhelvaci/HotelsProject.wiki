@@ -10,7 +10,6 @@
 + Last Name
   - Text Search
 + Birth Date
-  - Single Selection (As Years It can be None )
   - Single Selection (As Months It can be None)
 + Position 
   - Multi Selection
