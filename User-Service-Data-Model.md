@@ -1,3 +1,3 @@
 https://dbdiagram.io/d/67d01c3175d75cc844a61768
 
-![image](https://github.com/user-attachments/assets/77f90c03-6958-43d9-8117-4e2a640cfe12)
+![image](https://github.com/user-attachments/assets/04a3420b-274a-43d8-9e00-3d68dc07931d)
