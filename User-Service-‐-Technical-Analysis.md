@@ -81,13 +81,6 @@ http://localhost:8085/api/v1/employees-old
 
 ---
 
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findSummaryAll*
-http://localhost:8085/api/v1/employee/experience/summary
-
-- This endpoint displays the id and name of all employee experience.
-
----
-
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findById*
 http://localhost:8085/api/v1/employee/{emp-id}/experience/
 
@@ -124,13 +117,6 @@ http://localhost:8085/api/v1/employee/{emp-id}/experience
 ---
 
 ### **Employee Old Experience**
-
----
-
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findSummaryAll*
-http://localhost:8085/api/v1/employee-old/experience/summary
-
-- This endpoint displays the id and name of all old employee experience.
 
 ---
 
