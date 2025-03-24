@@ -191,7 +191,7 @@ http://localhost:8085/api/v1/positions/summary
 
 ---
 
-$\textsf{\color[rgb]{0.0, 1.0, 1.0}POST}$ *findAll*
+$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
 http://localhost:8085/api/v1/positions
 
 - This endpoint lists positions that ACTIVE
