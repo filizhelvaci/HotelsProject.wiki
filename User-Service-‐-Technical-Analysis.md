@@ -159,7 +159,7 @@ http://localhost:8085/api/v1/departments/summary
 
 ---
 
-$\textsf{\color[rgb]{0.0, 1.0, 1.0}POST}$ *findAll*
+$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
 http://localhost:8085/api/v1/departments
 
 - This endpoint lists departments that ACTIVE
