@@ -142,7 +142,7 @@ http://localhost:8085/api/v1/employee-old/{emp-id}/experience/
 ---
 
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
-http://localhost:8085/api/v1/employee/experiences
+http://localhost:8085/api/v1/employee-old/experiences
 
 - This endpoint lists employee experiences that meet the conditions
 
