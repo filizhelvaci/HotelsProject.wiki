@@ -103,9 +103,9 @@ http://localhost:8085/api/v1/employee/experience
 ---
 
 $\textsf{\color[rgb]{1.0, 1.0, 0.0}PUT}$ *update*
-http://localhost:8085/api/v1/employee/{emp-id}/experience/{exp-id}
+http://localhost:8085/api/v1/employee/{emp-id}/experience
 
-- This allows updating the employee experience information given the endpoint employee-id and experience-id.
+- This allows the employee's current experience information to be updated when the endpoint employee ID is given
 
 ---
 
