@@ -121,14 +121,14 @@ http://localhost:8085/api/v1/employee/{emp-id}/experience
 ---
 
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findById*
-http://localhost:8085/api/v1/employee-old/{emp-id}/experience
+http://localhost:8085/api/v1/employee-old/{emp-id}/experiences
 
 - This allows viewing of the entire work experience of an employee given the endpoint employee id.
 
 ---
 
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
-http://localhost:8085/api/v1/employee-old/experiences
+http://localhost:8085/api/v1/employees-old/experience
 
 - This endpoint lists employee experiences that meet the conditions
 
