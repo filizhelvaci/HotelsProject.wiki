@@ -58,7 +58,7 @@
 + Start Date
 + Transition Date
 
-### _Employee Create_: On this screen, the following information about employees is entered into the system.Every employee should have a position and every position should have a department to which it reports.
+### _Employee Create_: On this screen, personal information and new work experience information about employees are entered and the registration process is done with the same button. However, if a new unit or position is assigned later, another screen should appear where new job information can be added.
 
 **Personel Information**
 + First Name
@@ -78,7 +78,7 @@
 + Supervisor           
 + Start Date             
 
-### _Employee Update_: On this screen, the employee's information is displayed and this information needs to be updated.Only salary and supervisor information can be updated in the job information field. If the position and department will change - it should be created from the new job information screen
+### _Employee Update_: This screen displays the employee's information and this information needs to be updated. Only the salary and manager information of the current experience can be updated in the job information area. If the position and department will change - it should be created from the new job information screen. In other words, if the person's job will change, this process should be done from the new work experience creation screen.
 
 **Personel Information**
 + First Name
