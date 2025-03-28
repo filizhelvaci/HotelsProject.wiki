@@ -34,14 +34,14 @@ http://localhost:8085/api/v1/employees
 $\textsf{\color[rgb]{0.0, 1.0, 1.0}POST}$ *create*
 http://localhost:8085/api/v1/employee
 
-- This endpoint allows creating a new employee.
+- This endpoint allows creating a new employee with current experience.
 
 ---
 
 $\textsf{\color[rgb]{1.0, 1.0, 0.0}PUT}$ *update*
 http://localhost:8085/api/v1/employee/{id}
 
-- This allows updating the information of the employee given the endpoint id.
+- This allows updating the employee's personal information and current work experience, salary and supervisor, given the endpoint ID.
 
 ---
 
@@ -81,56 +81,10 @@ http://localhost:8085/api/v1/employees-old
 
 ---
 
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findById*
-http://localhost:8085/api/v1/employee/{emp-id}/experience
-
-- This allows viewing of the entire work experience of an employee given the endpoint employee id.
-
----
-
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
-http://localhost:8085/api/v1/employee/experiences
-
-- This endpoint lists employee experiences that meet the conditions
-
----
-
 $\textsf{\color[rgb]{0.0, 1.0, 1.0}POST}$ *create*
 http://localhost:8085/api/v1/employee/experience
 
 - This endpoint enables the creation of new employee experience.
-
----
-
-$\textsf{\color[rgb]{1.0, 1.0, 0.0}PUT}$ *update*
-http://localhost:8085/api/v1/employee/{emp-id}/experience
-
-- This allows the employee's current experience information to be updated when the endpoint employee ID is given
-
----
-
-$\textsf{\color[rgb]{1.0, 0.0, 0.0}DELETE}$ *delete*
-http://localhost:8085/api/v1/employee/{emp-id}/experience
-
-- This deletes the last employee experience for the employee given the endpoint employee id.
-
----
-
-### **Employee Old Experience**
-
----
-
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findById*
-http://localhost:8085/api/v1/employee-old/{emp-id}/experiences
-
-- This allows viewing of the entire work experience of an employee given the endpoint employee id.
-
----
-
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findAll*
-http://localhost:8085/api/v1/employees-old/experience
-
-- This endpoint lists employee experiences that meet the conditions
 
 ---
 
