@@ -78,6 +78,15 @@
 + Supervisor           
 + Start Date             
 
+### _Employee Experience Create_: When the employee's position or unit changes, it is added as a new experience.
+
+**New Job Information**
++ Salary               
++ Position          
++ Department
++ Supervisor           
++ Start Date
+
 ### _Employee Update_: This screen displays the employee's information and this information needs to be updated. Only the salary and manager information of the current experience can be updated in the job information area. If the position and department will change - it should be created from the new job information screen. In other words, if the person's job will change, this process should be done from the new work experience creation screen.
 
 **Personel Information**
