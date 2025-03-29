@@ -82,7 +82,7 @@ http://localhost:8085/api/v1/employees-old
 ---
 
 $\textsf{\color[rgb]{0.0, 1.0, 1.0}POST}$ *create*
-http://localhost:8085/api/v1/employee/experience
+http://localhost:8085/api/v1/employee/{id}/experience
 
 - This endpoint enables the creation of new employee experience.
 
