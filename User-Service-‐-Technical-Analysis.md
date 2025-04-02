@@ -113,6 +113,13 @@ http://localhost:8085/api/v1/department/{id}
 
 ---
 
+$\textsf{\color[rgb]{1.0, 0.0, 0.0}DELETE}$ *delete*
+http://localhost:8085/api/v1/department/{id}
+
+- This deletes the department with the given endpoint id.
+
+---
+
 ### **Position**
 
 ---
@@ -142,5 +149,12 @@ $\textsf{\color[rgb]{1.0, 1.0, 0.0}PUT}$ *update*
 http://localhost:8085/api/v1/position/{id}
 
 - This allows updating the position information given the endpoint id.
+
+---
+
+$\textsf{\color[rgb]{1.0, 0.0, 0.0}DELETE}$ *delete*
+http://localhost:8085/api/v1/position/{id}
+
+- This deletes the position with the given endpoint id.
 
 ---
