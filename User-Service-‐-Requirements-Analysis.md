@@ -50,7 +50,7 @@
 + Supervisor            
 + Start Date
 
-**Past Job Information
+**Past Job Information**
 + Salary               
 + Position          
 + Department
@@ -110,7 +110,7 @@
 ## **OLD_EMPLOYEE**
 + Stores old_employees information.
 
-### _Old_Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering.
+### _Old Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering.
 
  **Filtiring Fields**
 + Last Name
@@ -133,7 +133,7 @@
 + Start Date
 + End Date
 
-### _Old_Employee Details_: Detailed information of the old_employee will be displayed on this screen.
+### _Old Employee Details_: Detailed information of the old_employee will be displayed on this screen.
 
 **Personal Information**
 + First Name
