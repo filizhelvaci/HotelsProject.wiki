@@ -107,7 +107,7 @@
 ### _Employee Delete_: The employee should be deleted. However, deleted employee information must be displayed in the former employees list.
 
 ---
-## **OLD_EMPLOYEE**
+## **OLD EMPLOYEE**
 + Stores old_employees information.
 
 ### _Old Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering.
