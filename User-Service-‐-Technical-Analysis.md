@@ -52,14 +52,7 @@ http://localhost:8085/api/v1/employee/{id}
 
 ---
 
-### **Employee_Old**
-
----
-
-$\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findSummaryAll*
-http://localhost:8085/api/v1/employees-old/summary
-
-- This endpoint displays the id and name of all old employees.
+### **Employee Old**
 
 ---
 
@@ -95,7 +88,7 @@ http://localhost:8085/api/v1/employee/{id}/experience
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findSummaryAll*
 http://localhost:8085/api/v1/departments/summary
 
-- This endpoint displays the id and name of all departments.
+- This endpoint displays the id and name of that ACTIVE departments.
 
 ---
 
@@ -127,7 +120,7 @@ http://localhost:8085/api/v1/department/{id}
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findSummaryAll*
 http://localhost:8085/api/v1/positions/summary
 
-- This endpoint displays the id and name of all positions.
+- This endpoint displays the id and name of that ACTIVE positions.
 
 ---
 
