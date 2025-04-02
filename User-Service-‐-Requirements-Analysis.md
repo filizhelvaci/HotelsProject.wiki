@@ -108,7 +108,7 @@
 
 ---
 ## **OLD EMPLOYEE**
-+ Stores old_employees information.
++ Stores old employees information.
 
 ### _Old Employees Listing_: On this screen, old_employees will be listed with the fields listed below. I should be able to make a list by filtering.
 
