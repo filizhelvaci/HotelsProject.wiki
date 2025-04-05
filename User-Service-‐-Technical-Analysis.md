@@ -20,7 +20,7 @@ http://localhost:8085/api/v1/employees/summary
 $\textsf{\color[rgb]{0.0, 1.0, 0.0}GET}$ *findById*
 http://localhost:8085/api/v1/employee/{id}
 
-- Displays the employee given this endpoint id.
+- This endpoint displays the personal information and work experiences of the employee given the identity.
 
 ---
 
