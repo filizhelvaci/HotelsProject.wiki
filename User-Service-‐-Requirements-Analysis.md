@@ -83,7 +83,6 @@
 **New Job Information**
 + Salary               
 + Position          
-+ Department
 + Supervisor           
 + Start Date
 
