@@ -7,7 +7,7 @@ Hotel Reservation System was designed as an application where hotel personnel wi
 The service where the room, room type and assets in the rooms are managed.
 
 ### **Room**
- 
+
 ---
 
 `GET` *findSummaryAll*
