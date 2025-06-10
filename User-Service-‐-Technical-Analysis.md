@@ -7,7 +7,6 @@ Hotel Reservation System was designed as an application where hotel personnel wi
 This service includes personal information of hotel employees, their work experience in the hotel, positions and departments.
 
 ### **Employee**
- 
 ---
 
 `GET` *findSummaryAll*
