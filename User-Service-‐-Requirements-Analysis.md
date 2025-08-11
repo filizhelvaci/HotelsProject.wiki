@@ -9,8 +9,6 @@
  **Filtiring Fields**
 + Last Name
   - Text Search
-+ Birth Date
-  - Single Selection (As Months It can be None)
 + Position 
   - Multi Selection
 + Department
@@ -43,20 +41,13 @@
 + Updated At
 + Updated By
 
-**Current Job Information**
+**All Job Information**
 + Salary               
 + Position          
 + Department
-+ Supervisor            
++ Manager            
 + Start Date
-
-**Past Job Information**
-+ Salary               
-+ Position          
-+ Department
-+ Supervisor            
-+ Start Date
-+ Transition Date
++ End Date
 
 ### _Employee Create_: On this screen, personal information and new work experience information about employees are entered and the registration process is done with the same button. However, if a new unit or position is assigned later, another screen should appear where new job information can be added.
 
@@ -71,21 +62,12 @@
 + Gender 
 + Nationality
 
-**New Job Information**
+**New Job Information** 
 + Salary               
 + Position          
-+ Department
-+ Supervisor           
-+ Start Date             
-
-### _Employee Experience Create_: When the employee's position or unit changes, it is added as a new experience.
-
-**New Job Information**
-+ Salary               
-+ Position          
-+ Supervisor           
-+ Start Date
-
++ Department           
++ Start Date          
+   
 ### _Employee Update_: This screen displays the employee's information and this information needs to be updated. Only the salary and manager information of the current experience can be updated in the job information area. If the position and department will change - it should be created from the new job information screen. In other words, if the person's job will change, this process should be done from the new work experience creation screen.
 
 **Personel Information**
@@ -98,12 +80,24 @@
 + Birth Date
 + Gender 
 + Nationality      
-
-**Current Job Information**       
-+ Salary
-+ Supervisor           
                     
-### _Employee Delete_: The employee should be deleted. However, deleted employee information must be displayed in the former employees list.
+### _Employee Delete_: The employee must be deleted. However, the deleted employee information is moved to the former employee list. During this process, the employee's experience is moved to the former employee experience. Additionally, if the employee is a manager of a department, another manager is assigned to that department. After these steps, the employee can be deleted.
+
+### _Employee Experience Create_: When the employee's position or unit changes, it is added as a new experience.
+
+**New Job Information**
++ Salary               
++ Position          
++ Department           
++ Start Date
+
+### _Employee Experience Update_: An update is made when the employee's position or unit is entered incorrectly or needs to be changed.
+
+**Update Job Information**
++ Salary               
++ Position          
++ Department           
++ Start Date
 
 ---
 ## **OLD EMPLOYEE**
@@ -114,8 +108,6 @@
  **Filtiring Fields**
 + Last Name
   - Text Search
-+ Start/End Date (Filtering to display employees who worked between 2 selected dates)
-  - Date Picker (2)
 + Position 
   - Multi Selection
 + Department
@@ -127,7 +119,6 @@
 + E Mail
 + Phone Number         
 + Position          
-+ Supervisor
 + Department           
 + Start Date
 + End Date
@@ -148,10 +139,8 @@
 **Past Job Information**
 + Salary               
 + Position          
-+ Department
-+ Supervisor            
++ Department    
 + Start Date
-+ Transition Date
 + End Date 
 
 ---
@@ -182,6 +171,8 @@
 
 ### _Department Listing_: I should be able to view All Departments on this screen
 + Department Name
++ Department Status
++ Department Manager
 + Created At
 + Created By
 + Updated At
@@ -189,8 +180,10 @@
 
 ### _Department Create_: I should be able to add a new department from this screen
 + Department Name
++ Department Manager
 
 ### _Department Update_: I should be able to update the department name from this screen.
 + Department Name
++ Department Manager
 
 
