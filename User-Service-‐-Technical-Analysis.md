@@ -80,6 +80,13 @@ http://localhost:8085/api/v1/employee/{id}/experience
 
 ---
 
+`PUT` *update*
+http://localhost:8085/api/v1/employee/{id}/experience
+
+- This endpoint ensures the new employee experience is updated.
+
+---
+
 ### **Department**
 
 ---
