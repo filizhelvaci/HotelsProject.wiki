@@ -11,7 +11,7 @@
   - Multi Selection
 + Room Number 
   - Multi Selection
-+ User (who created the reservation)
++ Booker
   - Text Search 
 + Check-in Date
   - Date Range
@@ -19,7 +19,8 @@
   - Date Range
 
  **Display Fields**
-+ User (First Name + Last Name) (-> user_id üzerinden User Service’ten gelir)
++ Booker (First Name + Last Name)
++ Customer (First Name + Last Name)
 + Room Number (-> room_id üzerinden Room Service'ten gelir)
 + Check-in Date
 + Check-out Date
@@ -44,16 +45,22 @@
 + Room Number
 + Room Type
 
-**User Information**
+**Booker Information**
 + First Name
 + Last Name
 + Phone Number             
-+ E Mail
+
+**Customer Information**
++ First Name
++ Last Name
++ Phone Number
++ Email             
 
 ### _Reservation Create_: On this screen, a new reservation can be created for a selected room and dates.
 
 + Room
-+ User
++ Booker
++ Customer
 + Check-in Date             
 + Check-out Date
 + Status = CREATED (default)
