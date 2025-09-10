@@ -19,9 +19,8 @@
   - Date Range
 
  **Display Fields**
-+ Reservation ID
-+ User (First Name + Last Name) -> user_id üzerinden User Service’ten gelir
-+ Room Number -> room_id üzerinden Room Service'ten gelir
++ User (First Name + Last Name) (-> user_id üzerinden User Service’ten gelir)
++ Room Number (-> room_id üzerinden Room Service'ten gelir)
 + Check-in Date
 + Check-out Date
 + Status
@@ -33,7 +32,6 @@
 ### _Reservation Details_: Detailed information of the reservation will be displayed on this screen.
 
 **Reservation Information**
-+ Reservation ID
 + Check-in Date
 + Check-out Date
 + Status
@@ -43,12 +41,10 @@
 + Updated By
 
 **Room Information**
-+ Room ID
 + Room Number
 + Room Type
 
 **User Information**
-+ User ID
 + First Name
 + Last Name
 + Phone Number             
@@ -56,8 +52,8 @@
 
 ### _Reservation Create_: On this screen, a new reservation can be created for a selected room and dates.
 
-+ Room ID
-+ User ID
++ Room
++ User
 + Check-in Date             
 + Check-out Date
 + Status = CREATED (default)
@@ -65,7 +61,12 @@
 **Rules:**
 + Room must be available between check-in and check-out dates.
 + Reservation cannot overlap with an existing confirmed reservation.
-+ When created successfully, a ReservationCreated event is published to Kafka.        
++ When created successfully, a ReservationCreated event is published to Kafka.
+
+### _Reservation Rooms Availabilit_: On this screen, the availability of rooms between the given dates is checked and available rooms are brought.
+
++ Check-in Date             
++ Check-out Date        
    
 ### _Reservation Update_: This screen allows updating the check-in and check-out dates of an existing reservation.
 
@@ -79,7 +80,7 @@
 + If status = CANCELLED → room becomes available again.
 + When status changes, corresponding Kafka events (ReservationConfirmed, ReservationCancelled) are published.
                     
-### _Reservation Cancel_: In this service, the reservation must be cancelled.A ReservationCancelled event is published to Kafka.
+### _Reservation Cancel_: A reservation placed in this service must be canceled. A Reservation Cancelled event is emitted in Kafka.
 
 + Status is set to CANCELLED.
 
