@@ -37,6 +37,10 @@
 + Check-in Date
 + Check-out Date
 + Status
++ Created At
++ Created By
++ Updated At
++ Updated By
 
 **Room Information**
 + Room ID
@@ -49,11 +53,6 @@
 + Last Name
 + Phone Number             
 + E Mail
-
-+ Created At
-+ Created By
-+ Updated At
-+ Updated By
 
 ### _Reservation Create_: On this screen, a new reservation can be created for a selected room and dates.
 
