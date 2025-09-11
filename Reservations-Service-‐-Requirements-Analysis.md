@@ -21,7 +21,7 @@
  **Display Fields**
 + Booker (First Name + Last Name)
 + Customer (First Name + Last Name)
-+ Room Number (-> room_id üzerinden Room Service'ten gelir)
++ Room Number
 + Check-in Date
 + Check-out Date
 + Status
