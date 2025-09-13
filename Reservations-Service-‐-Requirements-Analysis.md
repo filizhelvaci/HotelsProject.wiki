@@ -70,7 +70,7 @@
 + Reservation cannot overlap with an existing confirmed reservation.
 + When created successfully, a ReservationCreated event is published to Kafka.
 
-### _Reservation Rooms Availabilit_: On this screen, the availability of rooms between the given dates is checked and available rooms are brought.
+### _Reservation Rooms Availability_: On this screen, the availability of rooms between the given dates is checked and available rooms are brought.
 
 + Check-in Date             
 + Check-out Date        
