@@ -26,7 +26,7 @@ http://localhost:8087/api/v1/reservations
 `POST` *create*
 http://localhost:8087/api/v1/reservation
 
--This endpoint allows the creation of a new reservation.
+- This endpoint allows the creation of a new reservation.
 
 ---
 
@@ -54,11 +54,11 @@ http://localhost:8087/api/v1/reservation/{id}
 `PUT` *update*
 http://localhost:8087/api/v1/reservation/{id}/check_in
 
--This ensures that the status of the reservation given the endpoint ID is check_in.
+- This ensures that the status of the reservation given the endpoint ID is check_in.
 
 ---
 
 `PUT` *update*
 http://localhost:8087/api/v1/reservation/{id}/check_out
 
--This ensures that the status of the reservation given the endpoint ID is check_out.
+- This ensures that the status of the reservation given the endpoint ID is check_out.
