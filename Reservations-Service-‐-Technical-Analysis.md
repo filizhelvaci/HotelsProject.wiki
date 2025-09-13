@@ -30,6 +30,13 @@ http://localhost:8087/api/v1/reservation
 
 ---
 
+`GET` *findAllAvailibiltyRoom*
+http://localhost:8087/api/v1/reservation/rooms
+
+- This endpoint lists rooms available between the given dates.
+
+---
+
 `PUT` *update*
 http://localhost:8087/api/v1/reservation/{id}
 
