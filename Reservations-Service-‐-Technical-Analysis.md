@@ -2,7 +2,7 @@
 
 Hotel Reservation System was designed as an application where hotel personnel with different authorities can organize the operation of the hotel and customers who want to come to the hotel can make reservations.
 
-## Reservations Service 🛎️
+## Reservation Service 🛎️
 
 This service includes records of reservations and changes to their status.
 
