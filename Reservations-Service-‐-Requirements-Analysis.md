@@ -26,9 +26,7 @@
 + Check-out Date
 + Status
 + Created At 
-+ Created By
 + Updated At
-+ Updated By
 
 ### _Reservation Details_: Detailed information of the reservation will be displayed on this screen.
 
