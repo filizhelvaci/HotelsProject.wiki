@@ -70,8 +70,14 @@
 
 ### _Reservation Rooms Availability_: On this screen, the availability of rooms between the given dates is checked and available rooms are brought.
 
+**Parameter Fields**
 + Check-in Date             
-+ Check-out Date        
++ Check-out Date 
+
+**Display Fields**
++ Room Type Name             
++ Room Type Price
++ Person Count        
    
 ### _Reservation Update_: This screen allows updating the check-in and check-out dates of an existing reservation.
 
