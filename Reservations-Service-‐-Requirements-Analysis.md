@@ -77,7 +77,8 @@
 **Display Fields**
 + Room Type Name             
 + Room Type Price
-+ Person Count        
++ Person Count 
++ Room Size       
    
 ### _Reservation Update_: This screen allows updating the check-in and check-out dates of an existing reservation.
 
