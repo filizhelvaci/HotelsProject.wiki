@@ -75,6 +75,7 @@
 + There should not be any other reservations for the same room that conflict with each other on the check-in and check-out dates.
 + When created successfully, a ReservationCreated event is published to Kafka.
 
+**Reservation Info**
 + Room
 + Booker
 + Customer
