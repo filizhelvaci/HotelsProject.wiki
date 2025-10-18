@@ -101,16 +101,13 @@
 **Rules:**
 + If the room is not the same, the status information and reservation information of the old room must first be cleared.
 + Then new room and reservation info must update 
-+ Reservation status can be from CREATED → CREATED / CONFIRMED / CANCELLED
-+ If status = CREATED / CONFIRMED → reservation is locked for that period.
-+ If status = CANCELLED → room becomes available again.
-+ When status changes, corresponding Kafka events (ReservationConfirmed, ReservationCancelled) are published.
++ Reservation status can be from CREATED → CREATED
++ When status changes, corresponding Kafka events are published.
 
 **Updatable Fields**
 + Check-in Date
 + Check-out Date
-+ Room
-+ Status            
++ Room            
                     
 ### _Reservation Confirm_: This service updates the reservation status to CONFIRMED when the payment for the reservation is made or finalized.In Kafka, the Reservation CONFIRMED event is published.
 
