@@ -7,6 +7,8 @@
 ### _Reservation Listing_: On this screen, reservations will be listed with the fields listed below. I should be able to make a list by filtering by the following fields.
 
  **Filtiring Fields**
++ Customer Last Name
+  - Text Search
 + Reservation Status
   - Multi Selection
 + Room Number 
