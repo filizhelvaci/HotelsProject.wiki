@@ -59,7 +59,7 @@
 ### _Reservation Changes_: This is the screen where all changes and movements regarding the reservation are displayed.
 
 **Reservation Changes**
-+ Change Reason
++ Explanation
 + Old Status
 + New Status
 + Updated Time
@@ -113,7 +113,7 @@
                     
 ### _Reservation Confirm_: This service updates the reservation status to CONFIRMED when the payment for the reservation is made or finalized.In Kafka, the Reservation CONFIRMED event is published.
 
-+ An explanation can be written regarding the change made
++ User optionally enters payment or confirmation note
 + Status is set to CONFIRMED.
 
 ### _Reservation Cancel_: A reservation placed in this service must be canceled. A Reservation CANCELED event is emitted in Kafka.
