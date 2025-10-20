@@ -7,7 +7,7 @@
 ### _Reservation Listing_: On this screen, reservations will be listed with the fields listed below. I should be able to make a list by filtering by the following fields.
 
  **Filtiring Fields**
-+ Customer Last Name
++ Guest Last Name
   - Text Search
 + Reservation Status
   - Multi Selection
@@ -22,7 +22,7 @@
 
  **Display Fields**
 + Booker (First Name + Last Name)
-+ Customer (First Name + Last Name)
++ Guest (First Name + Last Name)
 + Room Number
 + Check-in Date
 + Check-out Date
@@ -50,7 +50,7 @@
 + Last Name
 + Phone Number             
 
-**Customer Information**
+**Guest Information**
 + First Name
 + Last Name
 + Phone Number
@@ -88,7 +88,7 @@
 + First Name
 + Last Name          
 
-**Customer Information**
+**Guest Information**
 + First Name
 + Last Name
 + Phone Number
@@ -99,7 +99,7 @@
 **Parameter Fields**
 + Check-in Date          
 + Check-out Date  
-+ Customer Count
++ Guest Count
 + Room Count
 
 **Display Fields**
