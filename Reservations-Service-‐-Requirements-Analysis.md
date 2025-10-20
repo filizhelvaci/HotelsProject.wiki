@@ -94,7 +94,7 @@
 + Phone Number
 + Email             
 
-### _Reservation Rooms Availability_:This screen checks room availability between the specified dates and, if the number of people is specified, also by number of people, and provides available rooms. A date of 2 is required. If the number of people is not specified, only those available by date should be listed.
+### _Reservation Rooms Availability_:This screen checks room availability between the specified dates and, if the number of people is specified, also by number of people, and provides available rooms. A date of 2 is required. If the number of people is not specified, only those available by date should be listed.If the number of people is not given when checking available rooms, at least one person must be selected.Also, the number of people should not exceed the capacity of the largest room.
 
 **Parameter Fields**
 + Check-in Date          
