@@ -56,10 +56,10 @@
 + Phone Number
 + Email             
 
-### _Reservation Changes_: This is the screen where all changes and movements regarding the reservation are displayed.
+### _Reservation Status Changes_: This is the screen where all changes and movements regarding the reservation are displayed.
 
-**Reservation Changes**
-+ Explanation
+**Reservation Status Changes**
++ Description
 + Old Status
 + New Status
 + Updated Time
@@ -69,21 +69,30 @@
 
 **Flow:**
 + Enters employee reservation information
-+ Reservation Status is CREATED
-+ One Record add to ReservationHistory table
++ Reservation status should be changed to created
 
 **Rules:**
-+ RoomStatus must be "EMPTY" 
++ Available rooms should be listed
 + There should not be any other reservations for the same room that conflict with each other on the check-in and check-out dates.
-+ When created successfully, a ReservationCreated event is published to Kafka.
++ Once created successfully, a message should appear on the screen that the reservation was created successfully.
 
-**Reservation Info**
-+ Room
-+ Booker
-+ Customer
-+ Check-in Date             
+**Reservation Information**
++ Check-in Date
 + Check-out Date
-+ Status = CREATED (default)
+
+**Room Information**
++ Room Number
++ Room Type
+
+**Booker Information**
++ First Name
++ Last Name          
+
+**Customer Information**
++ First Name
++ Last Name
++ Phone Number
++ Email             
 
 ### _Reservation Rooms Availability_:This screen checks room availability between the specified dates and, if the number of people is specified, also by number of people, and provides available rooms. A date of 2 is required. If the number of people is not specified, only those available by date should be listed.
 
@@ -91,6 +100,7 @@
 + Check-in Date          
 + Check-out Date  
 + Customer Count
++ Room Count
 
 **Display Fields**
 + Room Type Name             
@@ -101,30 +111,27 @@
 ### _Reservation Update_: This screen allows updating the check-in and check-out dates of an existing reservation.
 
 **Rules:**
-+ If the room is not the same, the status information and reservation information of the old room must first be cleared.
-+ Then new room and reservation info must update 
-+ Reservation status can be from CREATED → CREATED
-+ When status changes, corresponding Kafka events are published.
++ If room information has changed, the old room's reservation information must first be cleared. The reservation's status must be canceled so it can be used for another reservation.
++ Then, the new room and reservation information must be updated. The reservation status must be updated to "created."
++ Changes to the reservation and the new reservation information must be displayed on the screen.
 
 **Updatable Fields**
 + Check-in Date
 + Check-out Date
 + Room            
                     
-### _Reservation Confirm_: This service updates the reservation status to CONFIRMED when the payment for the reservation is made or finalized.In Kafka, the Reservation CONFIRMED event is published.
+### _Reservation Confirm_: This service ensures that the reservation is confirmed once the payment for the reservation is made or the reservation is completed.The confirmation of the reservation is displayed on the screen.
 
 + User optionally enters payment or confirmation note
-+ Status is set to CONFIRMED.
 
-### _Reservation Cancel_: A reservation placed in this service must be canceled. A Reservation CANCELED event is emitted in Kafka.
+### _Reservation Cancel_: This service cancels any previously made reservations. If a cancellation is requested, the reservation is canceled for a specific reason. Once the process is complete, a screen will display a notification that the reservation has been canceled.
 
-+ An explanation can be written regarding the change made
-+ Status is set to CANCELLED.
++ A description must be written regarding the reservation cancellation.
 
-### _Reservation Check-in_: On this screen, hotel staff will record that the customer entered the hotel.In Kafka, the Reservation CHECK_IN event is published.
+### _Reservation Check-in_:This service is used when a guest checks in to the hotel. A notification is sent to other units regarding this.
 
-+ Check-in: Status → CHECKED_IN.
++ If there is a statement that the guest wants to share with other units when they check in to the hotel, it should be written and reported here.
 
-### _Reservation Check-out_: On this screen, hotel staff will record that the customer left the hotel.In Kafka, the Reservation CHECK-OUT event is published.
+### _Reservation Check-out_: This service is used when a guest leaves the hotel. Other units must be notified that the guest has checked out.
 
-+ Check-out: Status → CHECKED_OUT.
++ If the guest has a statement that he/she would like to share with other units upon check-out, it should be written here and reported.
