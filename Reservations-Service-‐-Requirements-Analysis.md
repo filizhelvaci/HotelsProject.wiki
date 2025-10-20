@@ -108,7 +108,7 @@
 + Person Count 
 + Room Size       
    
-### _Reservation Update_: This screen allows updating the check-in and check-out dates of an existing reservation.
+### _Reservation Update_: This screen allows you to update room change requests or changes made to the check-in and check-out dates of an existing reservation.
 
 **Rules:**
 + If room information has changed, the old room's reservation information must first be cleared. The reservation's status must be canceled so it can be used for another reservation.
