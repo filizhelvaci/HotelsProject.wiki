@@ -67,8 +67,16 @@
 
 ### _Reservation Create_: This screen allows you to create a new reservation for the selected room and dates. The reservation owner's name, phone number, and email address are mandatory. The reservation's staff member's information must also be entered.
 
-**Flow:**
-+ Enters employee reservation information
++ The number of adults and children must be entered for each room.
++ If the number of adults is more than 1, there should be an option to add more rooms.
++ If there are children, the ages of the children in each room should be requested.
++ Booker may request that rooms be adjacent to each other.
++ Booker may request that rooms be on the same floor.
++ If the number of rooms increases, there must be at least one adult in each room.
++ No more than 5 children should be allowed in a room.
++ Fees are determined by the children's ages. The age of the children also matters, as does the option to bring an extra bed. Ages 0-4 are completely free, and a baby cot can be used. Ages 4-12 are charged half price, and if there aren't enough beds in the room, an extra bed must be provided. Ages 12-18 are charged full price, and the number of beds in the room must be sufficient.
++ If the number of people exceeds the capacity of the hotel's largest room, a warning should be issued and an increase in the number of rooms should be recommended. If possible, the number and layout of rooms should be adjusted according to the number of adults and children.
++ Enters agent reservation information
 + Reservation status should be changed to created
 
 **Rules:**
@@ -79,20 +87,25 @@
 **Reservation Information**
 + Check-in Date
 + Check-out Date
++ Adult Count
++ Kids Count
++ Room Count
 
-**Room Information**
-+ Room Number
-+ Room Type
-
-**Booker Information**
+**Agent Information**
 + First Name
 + Last Name          
 
-**Guest Information**
+**Booker Information**
 + First Name
 + Last Name
 + Phone Number
-+ Email             
++ Email      
+
+**Guest Information For Every Room**
++ Room Number
++ First Name
++ Last Name 
++ Kids Ages           
 
 ### _Reservation Rooms Availability_:This screen checks room availability between the specified dates and, if the number of people is specified, also by number of people, and provides available rooms. A date of 2 is required. If the number of people is not specified, only those available by date should be listed.If the number of people is not given when checking available rooms, at least one person must be selected.Also, the number of people should not exceed the capacity of the largest room.
 
