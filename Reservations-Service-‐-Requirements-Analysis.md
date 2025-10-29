@@ -7,13 +7,13 @@
 ### _Reservation Listing_: On this screen, reservations will be listed with the fields listed below. I should be able to make a list by filtering by the following fields.
 
  **Filtiring Fields**
-+ Guest Last Name
++ Booker Last Name
   - Text Search
 + Reservation Status
   - Multi Selection
 + Room Number 
   - Multi Selection
-+ Booker
++ Agent
   - Text Search 
 + Check-in Date
   - Date Range
@@ -21,9 +21,9 @@
   - Date Range
 
  **Display Fields**
++ Agent (First Name + Last Name)
 + Booker (First Name + Last Name)
-+ Guest (First Name + Last Name)
-+ Room Number
++ Room Number(Or Room Numbers)
 + Check-in Date
 + Check-out Date
 + Status
@@ -42,47 +42,57 @@
 + Updated By
 
 **Room Information**
-+ Room Number
-+ Room Type
++ Room Number/(s)
++ Room Type/(s)
 
-**Booker Information**
+**Agent Information**
 + First Name
 + Last Name
 + Phone Number             
 
-**Guest Information**
+**Booker Information**
 + First Name
 + Last Name
 + Phone Number
 + Email             
 
-### _Reservation Status Changes_: This is the screen where all changes and movements regarding the reservation are displayed.
+**Guest Information**
++ First Name
++ Last Name
++ Kids Ages             
+
+### _Reservation Status Changes_: This screen displays all changes and actions related to the reservation. These changes can be used to notify the reservation owner if there is a problem with the reservation or to resolve the issue.
 
 **Reservation Status Changes**
 + Description
 + Old Status
 + New Status
-+ Updated Time
-+ Updater 
++ Update Time
++ Updater
 
-### _Reservation Create_: This screen allows you to create a new reservation for the selected room and dates. The reservation owner's name, phone number, and email address are mandatory. The reservation's staff member's information must also be entered.
+### _Reservation Create_: This screen allows you to create a new reservation based on the number of guests and rooms provided between the selected dates. The reservation owner's first and last name, phone number, and email address are required. The booking agent's first and last name are required. For each room, the room number, the first and last name of the adult checking in, and the ages of any children staying in the room are required.
 
-+ The number of adults and children must be entered for each room.
-+ If the number of adults is more than 1, there should be an option to add more rooms.
-+ If there are children, the ages of the children in each room should be requested.
-+ Booker may request that rooms be adjacent to each other.
-+ Booker may request that rooms be on the same floor.
++ Check-in and check-out dates are required.
++ Guests can request that rooms be adjacent to each other.
++ Guests can request that rooms be on the same floor.
++ Guests must be able to request amenities such as a desk and a safe in the room.
++ If there is more than one adult, there should be an option to add rooms.
 + If the number of rooms increases, there must be at least one adult in each room.
-+ No more than 5 children should be allowed in a room.
-+ Fees are determined by the children's ages. The age of the children also matters, as does the option to bring an extra bed. Ages 0-4 are completely free, and a baby cot can be used. Ages 4-12 are charged half price, and if there aren't enough beds in the room, an extra bed must be provided. Ages 12-18 are charged full price, and the number of beds in the room must be sufficient.
-+ If the number of people exceeds the capacity of the hotel's largest room, a warning should be issued and an increase in the number of rooms should be recommended. If possible, the number and layout of rooms should be adjusted according to the number of adults and children.
-+ Enters agent reservation information
-+ Reservation status should be changed to created
++ The number of adults and children must be entered for each room.
++ If there are children, the ages of the children in each room must be entered.
++ A maximum of five children can be accommodated in a room.
++ Prices are determined by the children's ages. The children's ages and the option to bring an extra bed are also important. Children aged 0-4 stay free of charge, and a cot is available for use. Children aged 4-12 are charged half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12-18 are charged full price, and the number of beds in the room must be sufficient.
++ If the number of guests exceeds the capacity of the hotel's largest room, a warning will be given, and an increase in the number of rooms will be suggested. If possible, the number and layout of rooms should be adjusted according to the number of adults and children.
++ For each room reservation, the available rooms are listed, and room details can be viewed from these lists. The designated room is reserved.
++ If you wish to book multiple rooms, the first room is booked first, followed by the remaining rooms.
++ For a running reservation, the name and surname of an adult guest must be entered for each room reserved.
++ The reservation status will be changed to "created."
 
 **Rules:**
-+ Available rooms should be listed
-+ There should not be any other reservations for the same room that conflict with each other on the check-in and check-out dates.
-+ Once created successfully, a message should appear on the screen that the reservation was created successfully.
++ There must be no other reservations for the same room with overlapping check-in and check-out dates. + Each room must be listed with a separate availability check.
++ If any customer requests were marked before the reservation, these should also be considered for listing.
++ After the reservation is successfully created, a message should appear on the screen confirming the reservation's success.
++ After the reservation is created, an email containing the reservation information should be sent to the guest's email address.
 
 **Reservation Information**
 + Check-in Date
@@ -107,20 +117,21 @@
 + Last Name 
 + Kids Ages           
 
-### _Reservation Rooms Availability_:This screen checks room availability between the specified dates and, if the number of people is specified, also by number of people, and provides available rooms. A date of 2 is required. If the number of people is not specified, only those available by date should be listed.If the number of people is not given when checking available rooms, at least one person must be selected.Also, the number of people should not exceed the capacity of the largest room.
+### _Reservation Room Availability_: This screen checks room availability between the specified dates (by default, the check-in date should be one day after the current date and the check-out date should be the following day), and lists available rooms based on the number of people (if specified, the number of people is 1 person).
 
 **Parameter Fields**
-+ Check-in Date          
-+ Check-out Date  
-+ Guest Count
-+ Room Count
++ Check-in Date
++ Check-out Date
++ Number of Guests
++ Number of Rooms
++ Room Entities (If Checked)
 
-**Display Fields**
-+ Room Type Name             
+**Viewing Fields**
++ Room Type Name
 + Room Type Price
-+ Person Count 
-+ Room Size       
-   
++ Number of People
++ Room Size
+
 ### _Reservation Update_: This screen allows you to update room change requests or changes made to the check-in and check-out dates of an existing reservation.
 
 **Rules:**
