@@ -24,6 +24,8 @@
 + Agent (First Name + Last Name)
 + Booker (First Name + Last Name)
 + Room Number(Or Room Numbers)
++ Total Guest Count(Adult + Kids)
++ PNR Number
 + Check-in Date
 + Check-out Date
 + Status
@@ -36,34 +38,36 @@
 + Check-in Date
 + Check-out Date
 + Status
++ PNR Number
 + Created At
 + Created By
 + Updated At
 + Updated By
 
-**Room Information**
-+ Room Number/(s)
-+ Room Type/(s)
-
 **Agent Information**
 + First Name
-+ Last Name
-+ Phone Number             
++ Last Name           
 
 **Booker Information**
 + First Name
 + Last Name
 + Phone Number
-+ Email             
++ Email      
+       
+**Room Information(For Every Room)**
++ Room Number
++ Room Type
 
-**Guest Information**
+**Guest Information(For Every Room)**
 + First Name
 + Last Name
++ Adult Count
 + Kids Ages             
 
 ### _Reservation Status Changes_: This screen displays all changes and actions related to the reservation. These changes can be used to notify the reservation owner if there is a problem with the reservation or to resolve the issue.
 
 **Reservation Status Changes**
++ PNR Number
 + Description
 + Old Status
 + New Status
@@ -105,6 +109,7 @@
 + Adult Count
 + Kids Count
 + Room Count
++ Reservation date
 
 **Agent Information**
 + First Name
@@ -120,6 +125,7 @@
 + Room Number
 + First Name
 + Last Name 
++ Adult Count
 + Kids Ages           
 
 ### _Reservation Room Availability_: This screen checks room availability between specified dates (by default, check-in date should be the day after the current date, and check-out date should be the day after) and lists available rooms by occupancy (by default, occupancy is 1 person). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room will be listed separately.Each listing will display the available room types, including the number of rooms available for that room type, room numbers, and floors.
@@ -127,13 +133,14 @@
 **Parameter Fields**
 + Check-in Date
 + Check-out Date
-+ Number of Guests
++ Guest Count( Adult + kids(+12))
 
 **Filtering Fields**
 + Adjacent rooms (n units)
 + Rooms on the same floor
 + Private Safe
 + Desk
+
 
 **Viewing Fields**
 
@@ -160,29 +167,35 @@
 + Check-out Date
 + Description
 + Room(s)
-+ Number of rooms
++ Rooom Count
 + Ages of children
-+ Number of adults
-+ Name and Surname of guests staying in the room
-
-**Agent Information**
-+ First Name
-+ Last Name 
++ Adults Count
++ Guest First Name and Last Name (for every Room)
++ Updater
                     
-### _Reservation Confirmation_: This service allows the reservation to be confirmed after the reservation payment is made or the reservation is completed. Confirmation is required for payment verification and finalization of the reservation. If the reservation is not confirmed, check-in at the hotel is not permitted. The reservation confirmation is displayed on the screen. The description is a required field and must be at least 30 characters long.
+### _Reservation Confirmation_: This service allows the reservation to be confirmed after the reservation payment is made or the reservation is completed. 
 
-+ Agent enters the payment or confirmation note for reservation confirmation.
++ Confirmation is required for payment verification and finalization of the reservation. 
++ If the reservation is not confirmed, check-in at the hotel is not permitted. 
++ The reservation confirmation is displayed on the screen. 
++ The description is a required field and must be at least 30 characters long.
++ Agent should enters the payment or confirmation note for reservation confirmation.
+
+**Reservation Information**
++ Description
++ Updater
 
 ### _Reservation Cancellation_: This service is used to cancel a previously made reservation. In the event of a cancellation request, the reason for the cancellation must be included as an explanation. The reservation will be canceled. The reservation owner will be notified of the cancellation via email. For confirmed reservation cancellations, the full amount is non-refundable.
 
 + If a confirmed reservation is canceled up to one week before check-in, ninety percent of the fee will be refunded.
 + If a confirmed reservation is canceled one week or less before check-in, eighty percent of the fee will be refunded.
 + If a confirmed and checked-in guest wishes to cancel the reservation, only half of the remaining amount will be refunded, minus the day of stay.
-+ An explanation regarding the reservation cancellation is required.
++ An description regarding the reservation cancellation is required.
++ After the above checks are completed for the reservation cancellation, the booker will be notified, and if they confirm, the reservation will be canceled.
 
-**Agent Information**
-+ First Name
-+ Last Name          
+**Reservation Information**
++ Description
++ Updater          
 
 ### _Reservation Check In_: This service is used when the guest checks in.
 
@@ -190,8 +203,16 @@
 + If more than one room is reserved, the name and surname of each guest should be entered in the description field.
 + If there is any important detail regarding the guest's check-in, it should be included in the description field.
 
+**Reservation Information**
++ Description
++ Updater
+
 ### _Reservation Check-out_: This service is used when a guest checks out of the hotel.
 
 + If there is more than one room reserved and checked in, all of them must be used when checking out.
 + If there is more than one room reserved and checked in, the name and surname of the guest checking out must be entered in the description field when checking out from any of the rooms.
 + If there is a note that needs to be noted upon checkout, this information must be entered in the description field.
+
+**Reservation Information**
++ Description
++ Updater
