@@ -89,6 +89,11 @@
 + The reservation status will be changed to "created."
 
 **Rules:**
++ The check-in date cannot be past the date.
++ The check-out date must be after the check-in date.
++ The same person cannot make multiple reservations for the same date range.
++ The reservation owner (booker) can also be the guest
++ Each reservation requires a unique reservation code (PNR) to be created.
 + There must be no other reservations for the same room with overlapping check-in and check-out dates. + Each room must be listed with a separate availability check.
 + If any customer requests were marked before the reservation, these should also be considered for listing.
 + After the reservation is successfully created, a message should appear on the screen confirming the reservation's success.
@@ -117,20 +122,31 @@
 + Last Name 
 + Kids Ages           
 
-### _Reservation Room Availability_: This screen checks room availability between the specified dates (by default, the check-in date should be one day after the current date and the check-out date should be the following day), and lists available rooms based on the number of people (if specified, the number of people is 1 person).
+### _Reservation Room Availability_: This screen checks room availability between specified dates (by default, check-in date should be the day after the current date, and check-out date should be the day after) and lists available rooms by occupancy (by default, occupancy is 1 person). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room will be listed separately.Each listing will display the available room types, including the number of rooms available for that room type, room numbers, and floors.
 
 **Parameter Fields**
 + Check-in Date
 + Check-out Date
 + Number of Guests
-+ Number of Rooms
-+ Room Entities (If Checked)
+
+**Filtering Fields**
++ Adjacent rooms (n units)
++ Rooms on the same floor
++ Private Safe
++ Desk
 
 **Viewing Fields**
+
+**Room Type Information**
 + Room Type Name
 + Room Type Price
-+ Number of People
++ Number of Occupants
 + Room Size
+
+**Room Information**
++ Available Room Count
++ Room Numbers
++ Floors
 
 ### _Reservation Update_: This screen allows you to request room changes for an existing reservation, make changes to check-in and check-out dates, or update the reservation with an additional room table.
 
