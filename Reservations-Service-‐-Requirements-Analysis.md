@@ -1,7 +1,61 @@
 # RESERVATION SERVICE 
 + In this service, checks the availability of rooms, creates new reservations, lists existing reservations and updates/deletes when necessary.
 ---
-## **RESERVATION**
+## **RESERVATION -  GUEST BOOKER**
++ Stores reservation information for guest booker.
+
+### _Create Reservation_: This screen allows you to create a new reservation based on the number of guests and rooms available between the selected dates. The reservation owner's first and last name, phone number, and email address are required. For each room, the first and last name of the responsible adult scheduled to stay in the room and the ages of the children staying in the room are required.
+
++ Check-in and check-out dates are required.
++ Guests can request that rooms be adjacent to each other.
++ Guests can request that rooms be on the same floor.
++ Guests must be able to request amenities such as a desk and a safe in the room.
++ If there is more than one adult, there should be an option to add rooms.
++ If the number of rooms increases, at least one adult must be in each room.
++ The number of adults and children must be entered for each room.
++ If there are children, the ages of the children in each room must be entered.
++ A maximum of five children can stay in a room.
++ Prices are determined by the children's ages. The children's ages and the option to bring an extra bed are also important. Children ages 0-4 stay free, and cribs are available. Children aged 4-12 are charged half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12-18 are charged full price, and the number of beds in the room must be sufficient.
++ If the number of guests exceeds the capacity of the hotel's largest room, a warning will be given, and an increase in the number of rooms is recommended. If possible, the number and layout of rooms should be adjusted according to the number of adults and children.
++ Available rooms are listed for each room reservation, and room details can be viewed from these lists. The designated room is reserved.
++ If you wish to book more than one room, the first room is reserved first, followed by the remaining rooms.
++ For an ongoing reservation, the first and last name of an adult guest must be entered for each room reserved.
++ The reservation status will be changed to "created."
+
+**Rules:**
++ The check-in date cannot be later than the check-in date.
++ The check-out date must be later than the check-in date.
++ The same person cannot make multiple reservations for the same date range.
++ The reservation owner (booker) can also be a guest.
+A unique reservation number (PNR) must be created for each reservation.
+There must be no other reservations for the same room with overlapping check-in and check-out dates.
+Each room must be listed with a separate availability check.
+If any guest requests were marked before the reservation, these must also be considered for listing.
+After the reservation is successfully created, a message confirming the reservation's success should appear on the screen.
+After the reservation is created, an email containing the reservation information should be sent to the guest's email address.This email should also include information about contacting the hotel to cancel or change the reservation and information about the pricing policy.
+
+**Reservation Information**
++ Check-in Date
++ Check-out Date
++ Number of Adults
++ Number of Children
++ Number of Rooms
+
+**Booker Information**
++ First Name
++ Last Name
++ Phone Number
++ Email
+
+**Guest Information for Each Room**
++ First Name
++ Last Name
++ Number of Adults
++ Children's Ages
+
+---
+
+## **RESERVATION - MANAGEMENT PANEL**
 + Stores reservation information.
 
 ### _Reservation Listing_: On this screen, reservations will be listed with the fields listed below. I should be able to make a list by filtering by the following fields.
