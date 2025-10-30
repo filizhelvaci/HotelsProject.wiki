@@ -37,9 +37,9 @@ After the reservation is created, an email containing the reservation informatio
 **Reservation Information**
 + Check-in Date
 + Check-out Date
-+ Number of Adults
-+ Number of Children
-+ Number of Rooms
++ Adult Count
++ Kids Count
++ Room Count
 
 **Booker Information**
 + First Name
@@ -50,8 +50,8 @@ After the reservation is created, an email containing the reservation informatio
 **Guest Information for Each Room**
 + First Name
 + Last Name
-+ Number of Adults
-+ Children's Ages
++ Adult Count
++ Kids Ages
 
 ---
 
