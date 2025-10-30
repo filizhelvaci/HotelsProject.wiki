@@ -132,30 +132,50 @@
 + Number of People
 + Room Size
 
-### _Reservation Update_: This screen allows you to update room change requests or changes made to the check-in and check-out dates of an existing reservation.
+### _Reservation Update_: This screen allows you to request room changes for an existing reservation, make changes to check-in and check-out dates, or update the reservation with an additional room table.
 
-**Rules:**
-+ If room information has changed, the old room's reservation information must first be cleared. The reservation's status must be canceled so it can be used for another reservation.
-+ Then, the new room and reservation information must be updated. The reservation status must be updated to "created."
-+ Changes to the reservation and the new reservation information must be displayed on the screen.
++ If either the check-in or check-out date has changed, availability for the same room for those dates should be checked. If available, the same room should be reserved for the requested dates.
++ If the same room is not available, requests for the requested dates, number of guests, or additional rooms (if applicable) are accepted, and a new reservation is created.
++ The old reservation is canceled, making it available for future reservations.
++ Changed reservation information is notified to the reservation owner via email.
 
 **Updatable Fields**
 + Check-in Date
 + Check-out Date
-+ Room            
++ Description
++ Room(s)
++ Number of rooms
++ Ages of children
++ Number of adults
++ Name and Surname of guests staying in the room
+
+**Agent Information**
++ First Name
++ Last Name 
                     
-### _Reservation Confirm_: This service ensures that the reservation is confirmed once the payment for the reservation is made or the reservation is completed.The confirmation of the reservation is displayed on the screen.
+### _Reservation Confirmation_: This service allows the reservation to be confirmed after the reservation payment is made or the reservation is completed. Confirmation is required for payment verification and finalization of the reservation. If the reservation is not confirmed, check-in at the hotel is not permitted. The reservation confirmation is displayed on the screen. The description is a required field and must be at least 30 characters long.
 
-+ User optionally enters payment or confirmation note
++ Agent enters the payment or confirmation note for reservation confirmation.
 
-### _Reservation Cancel_: This service cancels any previously made reservations. If a cancellation is requested, the reservation is canceled for a specific reason. Once the process is complete, a screen will display a notification that the reservation has been canceled.
+### _Reservation Cancellation_: This service is used to cancel a previously made reservation. In the event of a cancellation request, the reason for the cancellation must be included as an explanation. The reservation will be canceled. The reservation owner will be notified of the cancellation via email. For confirmed reservation cancellations, the full amount is non-refundable.
 
-+ A description must be written regarding the reservation cancellation.
++ If a confirmed reservation is canceled up to one week before check-in, ninety percent of the fee will be refunded.
++ If a confirmed reservation is canceled one week or less before check-in, eighty percent of the fee will be refunded.
++ If a confirmed and checked-in guest wishes to cancel the reservation, only half of the remaining amount will be refunded, minus the day of stay.
++ An explanation regarding the reservation cancellation is required.
 
-### _Reservation Check-in_:This service is used when a guest checks in to the hotel. A notification is sent to other units regarding this.
+**Agent Information**
++ First Name
++ Last Name          
 
-+ If there is a statement that the guest wants to share with other units when they check in to the hotel, it should be written and reported here.
+### _Reservation Check In_: This service is used when the guest checks in.
 
-### _Reservation Check-out_: This service is used when a guest leaves the hotel. Other units must be notified that the guest has checked out.
++ If there is more than one reserved room, all of them will be marked upon check-in.
++ If more than one room is reserved, the name and surname of each guest should be entered in the description field.
++ If there is any important detail regarding the guest's check-in, it should be included in the description field.
 
-+ If the guest has a statement that he/she would like to share with other units upon check-out, it should be written here and reported.
+### _Reservation Check-out_: This service is used when a guest checks out of the hotel.
+
++ If there is more than one room reserved and checked in, all of them must be used when checking out.
++ If there is more than one room reserved and checked in, the name and surname of the guest checking out must be entered in the description field when checking out from any of the rooms.
++ If there is a note that needs to be noted upon checkout, this information must be entered in the description field.
