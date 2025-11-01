@@ -1,25 +1,26 @@
-###Reservation Home Page
+## Reservation Home Page
 When a guest booker wants to make a reservation, the hotel's home page opens.
 This page contains photos of the hotel and contact information.
 This page should display the check-in and check-out dates for the reservation.
 
 **Reservation Date Selection Action**
-In this field, the Check-in field should default to the day after the current date. The Check-out field should default to two days after the current date.
-When you click this field, a calendar should appear for selecting dates, and the default dates should be marked. Past dates should be disabled on the calendar. Select the desired dates from the calendar and click OK. Then close the calendar. The check-in date on the calendar should not be later than the check-out date. This control should be implemented on the calendar.
+- In this field, the Check-in field should default to the day after the current date. The Check-out field should default to two days after the current date.
+- When you click this field, a calendar should appear for selecting dates, and the default dates should be marked. Past dates should be disabled on the calendar. Select the desired dates from the calendar and click OK. Then close the calendar. The check-in date on the calendar should not be later than the check-out date. This control should be implemented on the calendar.
 Specifying the Number of Rooms and Entering the Number of Guests for a Reservation
-On the home page, next to the field displaying the reservation date, there should be a field displaying the total number of rooms and the total number of guests staying. Clicking this field should open a form. By default, 1 room should be selected. A maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
-Next to the "Add Room" field, there should be a field for selecting the number of adults. This field should be a maximum of 10. The default number should be 1.
-And a maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
-Next to the "Adult" field, there should be a field for selecting the number of children. This field should be 0 by default, and the maximum number of children per room should be 5. The total number of adults and children should not exceed 15.
-Each time the number of children is increased, there should be a drop-down list for selecting the child's age. Selections can be made up to a maximum of 17 years of age.
-When you click the "Add Room" button, fields for selecting the number of adults and children should appear next to it.
+- On the home page, next to the field displaying the reservation date, there should be a field displaying the total number of rooms and the total number of guests staying. Clicking this field should open a form. By default, 1 room should be selected. A maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
+- Next to the "Add Room" field, there should be a field for selecting the number of adults. This field should be a maximum of 10. The default number should be 1.
+- And a maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
+- Next to the "Adult" field, there should be a field for selecting the number of children. This field should be 0 by default, and the maximum number of children per room should be 5. The total number of adults and children should not exceed 15.
+- Each time the number of children is increased, there should be a drop-down list for selecting the child's age. Selections can be made up to a maximum of 17 years of age.
+- When you click the "Add Room" button, fields for selecting the number of adults and children should appear next to it.
 Once you've added rooms and entered the number of guests, click the "OK" button and close the screen.
-The total number of selected rooms and the total number of guests should appear in the fields on the main screen.
+- The total number of selected rooms and the total number of guests should appear in the fields on the main screen.
 
 **Special Requests Action for Reservations**
-There should be a Special Requests section next to the area where the number of rooms and guests are displayed. Clicking this should open a form. In this form, users can select requests such as: - Rooms should be adjacent to each other, - Rooms should be on the same floor, - Rooms should have a desk, - Rooms should have a private safe, - Rooms should have a smart TV. Once the selection is complete, click OK and close the form.
 
-###Room Selection Action for Reservations
+- There should be a Special Requests section next to the area where the number of rooms and guests are displayed. Clicking this should open a form. In this form, users can select requests such as: - Rooms should be adjacent to each other, - Rooms should be on the same floor, - Rooms should have a desk, - Rooms should have a private safe, - Rooms should have a smart TV. Once the selection is complete, click OK and close the form.
+
+** Room Selection Action for Reservations **
 
 Next to the fields for dates, number of rooms, and number of guests, there should be a "Check Rooms and Prices" button.
 Clicking this button should take you to another screen, where you should see buttons representing the number of rooms selected. Click the button for the room you want to select. The list should be filtered based on the number of adults and children you provide, as well as any special requests, and the available rooms should be listed.
