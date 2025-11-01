@@ -20,17 +20,16 @@ Once you've added rooms and entered the number of guests, click the "OK" button 
 
 - There should be a Special Requests section next to the area where the number of rooms and guests are displayed. Clicking this should open a form. In this form, users can select requests such as: - Rooms should be adjacent to each other, - Rooms should be on the same floor, - Rooms should have a desk, - Rooms should have a private safe, - Rooms should have a smart TV. Once the selection is complete, click OK and close the form.
 
-** Room Selection Action for Reservations **
+**Room Selection Action for Reservations**
 
-Next to the fields for dates, number of rooms, and number of guests, there should be a "Check Rooms and Prices" button.
+- Next to the fields for dates, number of rooms, and number of guests, there should be a "Check Rooms and Prices" button.
 Clicking this button should take you to another screen, where you should see buttons representing the number of rooms selected. Click the button for the room you want to select. The list should be filtered based on the number of adults and children you provide, as well as any special requests, and the available rooms should be listed.
-The first room button should be selected by default. The rooms that meet the desired features for this room should be listed.
-Each listed room should display its price, occupancy, room type, and reservation button.
+- The first room button should be selected by default. The rooms that meet the desired features for this room should be listed.
+- Each listed room should display its price, occupancy, room type, and reservation button.
 
-Viewing Details of Rooms Listed for Reservation
-Clicking the room details button below the room you want to view details of should open a screen displaying the room's details.
-This screen should display information such as the room's features (assets), the number of guests staying, the room size, the room services provided, and the room's price.
+**Viewing Details of Rooms Listed for Reservation**
 
-The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.
-
-If you've added more than one room, you must select the room from the other room(s). After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen.
+- Clicking the room details button below the room you want to view details of should open a screen displaying the room's details.
+- This screen should display information such as the room's features (assets), the number of guests staying, the room size, the room services provided, and the room's price.
+- The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.
+- If you've added more than one room, you must select the room from the other room(s). After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen.
