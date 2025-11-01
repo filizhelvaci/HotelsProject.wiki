@@ -6,7 +6,9 @@ This page should display the check-in and check-out dates for the reservation.
 **Reservation Date Selection Action**
 - In this field, the Check-in field should default to the day after the current date. The Check-out field should default to two days after the current date.
 - When you click this field, a calendar should appear for selecting dates, and the default dates should be marked. Past dates should be disabled on the calendar. Select the desired dates from the calendar and click OK. Then close the calendar. The check-in date on the calendar should not be later than the check-out date. This control should be implemented on the calendar.
-Specifying the Number of Rooms and Entering the Number of Guests for a Reservation
+
+**Specifying the Number of Rooms and Entering the Number of Guests for a Reservation**
+
 - On the home page, next to the field displaying the reservation date, there should be a field displaying the total number of rooms and the total number of guests staying. Clicking this field should open a form. By default, 1 room should be selected. A maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
 - Next to the "Add Room" field, there should be a field for selecting the number of adults. This field should be a maximum of 10. The default number should be 1.
 - And a maximum of 9 rooms can be added to a reservation. A total of 10 rooms can be reserved.
