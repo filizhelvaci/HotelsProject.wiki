@@ -33,5 +33,8 @@ Clicking this button should take you to another screen, where you should see but
 
 - Clicking the room details button below the room you want to view details of should open a screen displaying the room's details.
 - This screen should display information such as the room's features (assets), the number of guests staying, the room size, the room services provided, and the room's price.
-- The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.
-- If you've added more than one room, you must select the room from the other room(s). After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen.
+- The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.If you've added more than one room, you must select the room from the other room(s).
+
+**Reservation summary screen**
+
+- After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen. The total price including room charges and tax should be displayed in this area.
