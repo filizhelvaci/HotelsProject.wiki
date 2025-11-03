@@ -1,7 +1,7 @@
 ### _Reservation Listing_: On this screen, reservations will be listed using the fields listed below. I also need to be able to filter reservations using the filter fields provided below. Displaying the reservation status in the reservation list is necessary for staff to track reservations.
 
 **Display Fields**
-+ Representative (First Name + Last Name)
++ Agent (First Name + Last Name)
 + Booker (First Name + Last Name)
 + Room Number (or Room Numbers)
 + Total Guest Count (Adult + Child)
@@ -30,7 +30,7 @@
 + Room Number :
   Multiple Selection
   Multiple selections must be made from the drop-down list. Direct room numbers must also be allowed.
-+ Representative :
++ Agent :
   Text Search
   Searches must be made with a minimum of 1 character and a maximum of 20 characters.
   No numbers or special characters, other than periods, commas, dashes, and apostrophes, can be used in filtering. Searches can be made between letters and spaces. Searches cannot be made with multiple consecutive punctuation marks. Spaces can be used before or after the permitted punctuation marks.
