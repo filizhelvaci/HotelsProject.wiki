@@ -42,7 +42,6 @@ Clicking this button should take you to another screen, where you should see but
 
 **Reservation Completion Action**
 - Clicking the "Complete Reservation" button opens the reservation creation screen. This screen allows you to enter the name and surname of the adult responsible for each room. The name and surname fields cannot contain numbers or special characters. Spaces are accepted. Latin alphabets must begin and end with a letter. Punctuation marks such as "-", ", ", ". ", "'", "slashes, commas, periods, and dashes are accepted. Multiple consecutive punctuation marks and multiple spaces are not accepted. However, spaces are accepted before and after punctuation marks.For each room to be reserved, both fields (Name and Surname) must be entered.
-- After entering the necessary information for the room, the name, surname, email address and telephone number of the person making the reservation must be entered.
 - After entering the necessary information for the room, the name, surname, email address and phone number of the person making the reservation, as well as country, city and address information must be entered. 
 - The email address must be an e-mail address.
 - Make sure that the phone number is entered as a phone number that complies with international standards. 
