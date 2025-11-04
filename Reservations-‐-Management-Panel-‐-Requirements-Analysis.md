@@ -126,8 +126,10 @@ For each change, there should be a field for explaining the necessity of the cha
 ### _Finding Available Rooms for Reservations_: This screen is used by hotel staff when creating a reservation on the main reservation page.
 
 **Requirements for Reservations**  
-+ At the top of the screen, there should be a field showing the dates of the day after the current date and the day after that. Clicking on these fields should open a calendar. The check-in date should always be before the check-out date, and the selection of dates before the current date should be prohibited.
-+ After entering the dates, there should be a field next to the date information where you can increase the number of guests and the number of rooms. Clicking this field should open this form. There should be a drop-down list for selecting the number of adults and children. The total number of adults should not exceed 10. The number of children should not exceed 5. Rooms should be added using the "Add Room" button. If a room is added, the number of guests should be entered, ensuring that at least one adult is included in the room. Once the number of rooms and occupancy is complete, close the form by clicking the "OK" button. A summary of the form information, including the number of rooms and the number of guests, should be displayed next to the date field.
++ There should be a field at the top of the screen displaying the dates of the day after the current date and the day after. Clicking this field will open a calendar. The check-in date must always be before the check-out date, and dates before the current date should not be selected.
++ After entering the dates, next to the date information, there should be a field where you can increase the number of guests and the number of rooms. Clicking this field will open this form. There should be a drop-down list for selecting the number of adults and children. The total number of adults cannot exceed 10, and the number of children cannot exceed 5. If the number of children is greater than 0, each child must select their age from a drop-down list. The minimum age is 0 and the maximum age is 17.
++ Prices are determined by the children's ages. The age of the children and the option to bring an extra bed are also important. Children ages 0-4 stay free, and a crib is available. Children ages 4-12 are half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12-18 are charged full price and must have sufficient beds in the room.
++ Rooms should be added using the "Add Room" button. If a room is added, the number of guests should be entered, ensuring that at least one adult is included in the room. Once the number of rooms and occupancy is complete, close the form by clicking the "OK" button. A summary of the form information, including the number of rooms and the number of guests, should be displayed next to the date field.
 + If the booker has any special requests for the rooms, they should inform the agent. The special requests form for rooms should be opened and filled out, with options such as:
     - Rooms must be adjacent to each other
     - Rooms must be on the same floor
@@ -160,3 +162,46 @@ For each change, there should be a field for explaining the necessity of the cha
 + Number of Available Rooms
 + Room Numbers
 + Floors
+
+When you click on the room you want to detail among the listed rooms, the Room Details screen should open.Clicking on the room you want to detail within the listed rooms should open the Room Details screen. If the rooms to be reserved are selected for each room and the booker approves, the next step is to click the "Create Reservation" button. A screen opens where you can enter the necessary payment method, room responsible adult information, and booker information for the reservation.
+
+### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The booker's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.
+
++ The first and last name of an adult guest must be entered for each room booked.
++ The age information of any children staying in the room must also be entered.
++ The reservation status must be "created."
+
+**Rules:**
++ The same person cannot make multiple reservations for the same date range.
++ The reservation owner (booker) can also be a guest.
++ A unique reservation code (PNR) must be generated for each reservation.
++ Once the reservation is successfully created, a message confirming the reservation should appear on the screen.
++ After the reservation is created, an email containing the reservation information should be sent to the guest's email address. If payment is to be made upon arrival at the hotel, the PNR number sent to the email address must be requested from the booker. If the PNR number is provided, the reservation must be confirmed.
+
+**Reservation Information**
++ Check-in Date
++ Check-out Date
++ Number of Adults
++ Number of Children
++ Number of Rooms
++ Reservation Date
+
+**Agent Information**
++ First Name
++ Last Name
+
+**Booker Information**
++ First Name
++ Last Name
++ Phone Number
++ Email
++ Country
++ City
++ Address
+
+**Guest Information for Each Room**
++ Room Number
++ First Name
++ Last Name
++ Number of Adults
++ Children's Ages
