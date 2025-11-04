@@ -123,7 +123,19 @@ For each change, there should be a field for explaining the necessity of the cha
 + Update Time
 + Updater
 
-### _Reservation Room Availability_: This screen checks room availability between specified dates (by default, check-in date should be the day after the current date, and check-out date should be the day after) and lists available rooms by occupancy (by default, occupancy is 1 person). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room you wish to book will have a separate list of available rooms. Each listing displays the available room types for that room, including the number of rooms, room numbers, and floors.
+### _Finding Available Rooms for Reservations_: This screen is used by hotel staff when creating a reservation on the main reservation page.
+
+**Requirements for Reservations**:  
++ At the top of the screen, there should be a field showing the dates of the day after the current date and the day after that. Clicking on these fields should open a calendar. The check-in date should always be before the check-out date, and the selection of dates before the current date should be prohibited.
++ After entering the dates, there should be a field next to the date information where you can increase the number of guests and the number of rooms. Clicking this field should open this form. There should be a drop-down list for selecting the number of adults and children. The total number of adults should not exceed 10. The number of children should not exceed 5. Rooms should be added using the "Add Room" button. If a room is added, the number of guests should be entered, ensuring that at least one adult is included in the room. Once the number of rooms and occupancy is complete, close the form by clicking the "OK" button. A summary of the form information, including the number of rooms and the number of guests, should be displayed next to the date field.
++ If the booker has any special requests for the rooms, they should inform the agent. The special requests form for rooms should be opened and filled out, with options such as:
+    - Rooms must be adjacent to each other
+    - Rooms must be on the same floor
+    - Rooms must have a work desk
+    - Rooms must have a private safe.
+
+**Room Fetching Action**
++ When you click the "Fetch Rooms" button, another screen should open. At the top of this screen, there should be room numbers and tabs for those rooms. Each room tab should list rooms with the desired room features (check-in date, check-out date, number of guests, and special requests). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room you wish to book will have a separate list of available rooms. Each listing should also display the number of rooms by room type, room numbers, and floors.
 
 **Parameter Fields**
 + Check-in Date
@@ -148,4 +160,3 @@ For each change, there should be a field for explaining the necessity of the cha
 + Number of Available Rooms
 + Room Numbers
 + Floors
-
