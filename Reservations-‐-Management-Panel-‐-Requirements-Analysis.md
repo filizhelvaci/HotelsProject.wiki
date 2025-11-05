@@ -205,3 +205,36 @@ When you click on the room you want to detail among the listed rooms, the Room D
 + Last Name
 + Number of Adults
 + Children's Ages
+
+### _Reservation Update_: Clicking the Update button on the reservation details screen will update the reservation on the same screen. However, only permitted fields can be changed. Room and date changes are not permitted here. This requires creating a new reservation. This allows you to change the room attendant's name, surname, number and ages of children, and the number of adults in each room. This allows you to change the fields allowed on the form. For these changes, contact the hotel representative and provide the reason or necessity for the change in the description field. Each change should be added to the reservation history with an explanation. If you wish to change reservation dates or rooms, you must follow the steps for creating a new reservation.
+
++ If Booker wishes to change check-in and check-out dates and rooms outside of the updateable fields in their reservation, a new reservation must be created. However, confirmation must not be allowed, so the same person cannot have multiple reservations for the same date. When a reservation is created, the old reservation must be canceled and made available for other reservations.
++ The new reservation must have the same PNR Number, and the changed reservation information will be notified to Booker via email.
+
+**Reservation Information**
++ Number of Adults
++ Number of Children
++ Reservation Update Date
++ Description
+
+**Guest Information for Each Room**
++ First Name
++ Last Name
++ Number of Adults
++ Children's Ages
+
+**Agency Information**
++ First Name
++ Last Name
+
+### _Reservation Confirmation_: This service completes the reservation confirmation process by clicking the Confirm button on the details screen. The reservation must be confirmed after the reservation payment is made or the reservation is finalized.
+
++ Confirmation is required to verify payment and confirm the reservation.
++ If the reservation is not confirmed, check-in will not be permitted.
++ Description is a required field and must be at least 30 characters long.
++ The agent must enter the payment or confirmation note for reservation confirmation.
+
+**Reservation Information**
++ Reservation Confirmation Status
++ Description
++ Updater
