@@ -238,3 +238,31 @@ When you click on the room you want to detail among the listed rooms, the Room D
 + Reservation Confirmation Status
 + Description
 + Updater
+
+### _Reservation Cancellation_: This service is used to cancel a previously made reservation. Clicking the Cancel Reservation button on the reservation details screen opens a form for entering a description. After entering a description, click the Cancel Reservation button to complete the process. Alternatively, click the Close button to close the Cancellation Description screen. In case of a cancellation request, it is mandatory to include the reason for the cancellation as an explanation. A cancellation notification will be sent to the reservation owner via email. For confirmed reservation cancellations, the full amount is non-refundable.
+
++ If a confirmed reservation is canceled up to one week before the check-in date, ninety percent of the amount will be refunded.
++ If a confirmed reservation is canceled one week or less before the check-in date, eighty percent of the amount will be refunded.
++ If a confirmed and checked-in guest wishes to cancel the reservation, only half of the remaining amount, excluding the day of stay, will be refunded.
++ An explanation is required regarding the reservation cancellation. After the above checks for reservation cancellation are completed, the reservation holder will be notified and, if approved, the reservation will be canceled.
+
+**Reservation Information**
++ Description
++ Updater
+### _Reservation Check-in_: This service is used to determine the status of a guest's reservation by clicking the "Check-in" button on the Reservation details screen when they check in.
+
++ If there are multiple room reservations, it is marked if guests have arrived in all rooms. Guests of all rooms must wait for this check-in. However, the name and surname of the responsible person, which is updated with each guest's arrival, must be entered in the description field.
++ If there is any detail or an extreme situation regarding the guest's check-in, it must be added in the description field.
+
+**Reservation Information**
++ Description
++ Updater
+
+### _Reservation Check-out_: This service is used to indicate the status of a guest's reservation by clicking the "Check-out" button on the Reservation details screen when they check out.
+
++ If multiple rooms have been checked in, all rooms must be vacated upon check-out. However, if each room leaves at different times, the check-out times and the names and surnames of the room managers must be entered in the description field each time. When all rooms have been checked out, the "Checkout" button should be used.
++ If there is any information that needs to be noted upon checkout, this information should be entered in the description field.
+
+**Reservation Information**
++ Description
++ Updater
