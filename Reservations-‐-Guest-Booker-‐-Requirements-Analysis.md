@@ -35,18 +35,19 @@ Clicking this button should take you to another screen, where you should see but
 - This screen should display information such as the room's features (assets), the number of guests staying, the room size, the room services provided, and the room's price.
 - The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.If you've added more than one room, you must select the room from the other room(s).
 
-**Reservation summary screen**
+After selecting the number of rooms to reserve, the reservation automatically proceeds to the Reservation Completion screen.
 
-- After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen. The total price including room charges and tax should be displayed in this area.
-- When you click the buttons that display the number of rooms you wish to reserve, a list of rooms matching your reservation requests will appear until you click the "Confirm Reservation" button, allowing for room swaps if desired. The summary screen on the right side of the screen, including summaries of selected rooms and total prices, should be updated with each selection.
+**Reservation Summary Screen**
 
-**Reservation Completion Action**
-- Clicking the "Complete Reservation" button opens the reservation creation screen. This screen allows you to enter the name and surname of the adult responsible for each room. The name and surname fields cannot contain numbers or special characters. Spaces are accepted. Latin alphabets must begin and end with a letter. Punctuation marks such as "-", ", ", ". ", "'", "slashes, commas, periods, and dashes are accepted. Multiple consecutive punctuation marks and multiple spaces are not accepted. However, spaces are accepted before and after punctuation marks.For each room to be reserved, both fields (Name and Surname) must be entered.
-- After entering the necessary information for the room, the name, surname, email address and phone number of the person making the reservation, as well as country, city and address information must be entered. 
-- The email address must be an e-mail address.
-- Make sure that the phone number is entered as a phone number that complies with international standards. 
-- The country must be selected from the drop-down list. 
-- The city must be selected from the drop-down list. 
-- The address must be at least 10 and at most 250 characters. Special characters cannot be used except for the following characters, which include International Latin Characters and are frequently used in addresses: period, comma, slash "/", dash "-", backslash "\", parentheses "( )", hash "#", apostrophe "' ", colon ": ", double quotes ( " ), ampersand "&", numbers, spaces. Any other repeating spaces, or special characters. It must also consist of at least 3 words.
-- To allow card payment, a "Get a 10% discount on card payments" button should be provided. Payment should be made by card here. If the booker doesn't click this, payment will be made at the hotel entrance. 
-- When they click the "Complete Reservation" button, an email should be sent to the booker, including the reservation details and a 6-digit verification code. A screen should appear prompting them to enter the verification code. The booker must enter the verification code they receive in their email within 2 minutes. If they don't enter it or enter it incorrectly, there should be a "Resend" option. Once the verification code is entered correctly, the reservation is confirmed. The final reservation information should be sent to the booker via email.
+- After selecting all rooms, the information for the rooms to be reserved should appear on the right side of the screen. The total price, including room charges and taxes, should be displayed in this area.
+- When you click the buttons indicating the number of rooms you wish to reserve, a list of rooms matching your reservation requests will appear until you click the "Complete Reservation" button, and room changes can be made if desired. The summary screen on the right side of the screen should be updated with each selection, including summaries of the selected rooms and their total prices.
+
+**Guest Information Entry Action for Reservations**
+- When you click the "Complete Reservation" button, the reservation creation screen will open. This screen allows you to enter the first and last names of the adult responsible for each room. A minimum of 2 and a maximum of 50 characters must be entered in each field. Both fields (First and Last Name) must be entered for each room to be booked. - After entering the required room information, the booker's first and last name, email address, and phone number, as well as the country, city, and address, must be entered.
+- The email address must be an email address.
+- Ensure the phone number is entered as a phone number that complies with international standards.
+- The country must be selected from the drop-down list.
+- The city must be selected from the drop-down list.
+- The address must be at least 10 characters and at most 250 characters. It must also be at least 3 words.
+- For card payments, a "Get 10% discount on card payments" button must be provided. Payment must be made by card here. If the booker does not click this button, payment will be made at the hotel entrance.
+- Upon clicking the "Complete Reservation" button, an email containing the reservation information and a 6-digit verification code will be sent to the booker. A screen will appear asking them to enter the verification code. The booker must enter the verification code sent to their email address within 2 minutes. If not entered or entered incorrectly, there should be a "Resend" option. The reservation is confirmed when the verification code is entered correctly. The final reservation information should be emailed to the person making the reservation.
