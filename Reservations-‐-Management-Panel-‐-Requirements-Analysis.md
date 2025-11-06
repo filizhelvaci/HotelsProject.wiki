@@ -45,6 +45,17 @@ If both check-in and check-out dates are selected, only bookings matching those 
 + Reservation Check-in Date: The check-in date at the hotel where the reservation was made. By default, it should be sorted from newest to oldest.
 + Booker Name and Lastname :Sort from A to Z based on the reservation's first and last names.
 
+### _Reservation ByDays_: This screen is used by hotel management or authorized personnel to view monthly reservations and room occupancy rates and develop marketing strategies accordingly. The screen will contain the following fields. Each room should have a square, and the square should be colored according to the reservation status. Clicking on the square representing the room should display the room's reservation details.
+
+**Viewing Areas**
++ Days of the Month (from 1 to 31 as tab)
+
+**For Each Room**
++ Floor
++ Room Number
++ Room Type
++ Room Status ()
++ Reservation Status
 ### _Reservation Details_: The details of the reservation selected from the reservation list should be displayed on the screen along with the following information. This screen should display the reservation owner information, reservation employee information, reserved room information, the name and surname of the responsible adult occupying the room, the number of adults staying in each room, the number of children, and the reservation information.
 
 **Reservation Information**
