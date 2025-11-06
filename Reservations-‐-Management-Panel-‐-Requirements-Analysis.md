@@ -189,7 +189,7 @@ When you click on the room you want to detail among the listed rooms, the Room D
 + The reservation owner (booker) can also be a guest.
 + A unique reservation code (PNR) must be generated for each reservation.
 + Once the reservation is successfully created, a message confirming the reservation should appear on the screen.
-+ After the reservation is created, an email containing the reservation information should be sent to the guest's email address. If payment is to be made upon arrival at the hotel, the PNR number sent to the email address must be requested from the booker. If the PNR number is provided, the reservation must be confirmed.
++ After the reservation is created, an email containing the reservation information should be sent to the guest's email address. If payment is to be made upon arrival at the hotel, the PNR number sent to the email address must be requested from the booker. If the PNR number is provided, the reservation must be confirmed.If the PNR number is not provided correctly, the email address must be checked and resubmitted. This process cannot be repeated more than three times. The reservation will be cancelled.
 
 **Reservation Information**
 + Check-in Date
