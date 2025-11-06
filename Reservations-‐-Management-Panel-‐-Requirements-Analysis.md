@@ -20,25 +20,27 @@
 + Cancel
 
 **Filtering Fields**
-+ Booker Last Name:
++ Booker's Last Name:
 Text Search
 Search must be at least 1 character and at most 20 characters.
-+ Reservation Status:
++ Booking Status:
 Multiple Selection
 Multiple selections must be made from the drop-down list.
 + Room Number:
-Multiple Selections
-Multiple selections must be made from the drop-down list. Direct room numbers must also be allowed.
-+ Agent:
+Multiple Selection
+Multiple selections must be made from the drop-down list. Direct room numbers are also allowed.
++ Room Type:
+Multiple Selection
+Multiple selections must be made from the drop-down list.
++ Agency:
 Text Search
-Searchs must be made using a minimum of 1 character and a maximum of 20 characters.
+Searchs must be at least 1 character and at most 20 characters.
 + Check-in Date:
 Must be a date selected from the calendar.
 If only the check-in date is selected, only bookings scheduled for check-in on that day should be displayed.
 + Check-out Date:
 Must be a date selected from the calendar.
-If only the check-out date is selected, only bookings scheduled for check-out on that date should be displayed.
-If both check-in and check-out dates are selected, only bookings matching those two dates should be listed.
+If only the check-out date is selected, only bookings scheduled for check-out on that day should be displayed. If both check-in and check-out dates are selected, only bookings matching those two dates should be listed.
 
 **Sort Fields**
 + Created Date: The date the reservation was made. By default, it should be sorted from newest to oldest.
