@@ -32,7 +32,10 @@ Multiple selections must be made from the drop-down list. Direct room numbers ar
 + Room Type:
 Multiple Selection
 Multiple selections must be made from the drop-down list.
-+ Agency:
++ PNR Number
+Text Search
+Searchs must be at least 1 character and at most 6 characters.
++ Agent:
 Text Search
 Searchs must be at least 1 character and at most 20 characters.
 + Check-in Date:
