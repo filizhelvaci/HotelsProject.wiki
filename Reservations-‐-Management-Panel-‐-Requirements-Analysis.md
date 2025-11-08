@@ -140,7 +140,7 @@ This field should be mandatory for reservation cancellations, confirmation and u
 When you click on a room from the listed rooms to view its details, the Room Detail screen should open.
 If the rooms to be reserved have been selected and the person making the reservation has confirmed, the next step is to click the “Create Reservation” button.A screen will then open where you can enter the required payment method, the information of the responsible adult for the room, and the details of the person making the reservation.
 
-### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The reservation owner's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.
+### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The reservation owner's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.When creating a reservation, if a reservation is made for only one room, the reservation holder information for that room must be entered in the guest name and surname field.
 
 + There must be at least one adult in each room
 + The first and last name of an adult guest must be entered for each room booked.
@@ -182,26 +182,38 @@ If the rooms to be reserved have been selected and the person making the reserva
 + Adult Count
 + Children's Ages
 
-### _Reservation Update_: Clicking the Update button on the reservation details screen will update the reservation on the same screen. However, only permitted fields can be changed. Room and date changes are not permitted here. This requires creating a new reservation. This allows you to change the room attendant's name, surname, number and ages of children, and the number of adults in each room. This allows you to change the fields allowed on the form. For these changes, contact the hotel representative and provide the reason or necessity for the change in the description field. Each change should be added to the reservation history with an explanation. If you wish to change reservation dates or rooms, you must follow the steps for creating a new reservation.
+### _Reservation Update_: When the “Update” button on the reservation details screen is clicked, the update process begins on the same screen.
+If the reservation owner’s country, city, or address information, guest names, or children’s ages need to be changed, the updates can be made directly on this screen.
 
-+ If Booker wishes to change check-in and check-out dates and rooms outside of the updateable fields in their reservation, a new reservation must be created. However, confirmation must not be allowed, so the same person cannot have multiple reservations for the same date. When a reservation is created, the old reservation must be canceled and made available for other reservations.
-+ The new reservation must have the same PNR Number, and the changed reservation information will be notified to Booker via email.
+If the dates need to be changed, the system must first check the availability of the same rooms for the new dates.
+For this purpose, an availability check screen should be displayed, showing available rooms based on the saved reservation details.
+If the same rooms are available for the new dates, those rooms should be selected, and the update should be completed using the “Update Reservation” button.
 
-**Reservation Information**
-+ Number of Adults
-+ Number of Children
+If the same rooms are not available, alternative rooms should be shared with the reservation owner for approval.
+Once the approved rooms are selected, the reservation should be updated by clicking the “Update Reservation” button.
+
+When the update button is clicked, a new reservation should be created with the new rooms and dates, while the old reservation is canceled.
+If the previous reservation was already confirmed, the new reservation should also be automatically set to the confirmed status.
+The updated reservation can later be canceled, or if it remains confirmed, it can proceed with check-in.
+If the updated reservation is not yet confirmed, it must be confirmed either through payment or by fulfilling the required on-site payment conditions.
+
+During the update process, the Description field is mandatory and must be filled after clicking the “Update Reservation” button.
+Once the update process is completed, a new reservation is created, the old one is deleted, and the updated reservation details are sent to the reservation owner via email.
+The Reservation Code must remain the same and continue to be used throughout the update process.
+
+**Reservation Changing Information**
 + Reservation Update Date
 + Description
+
+**Reservation Owner**
++ Country
++ City
++ Address
 
 **Guest Information for Each Room**
 + First Name
 + Last Name
-+ Number of Adults
 + Children's Ages
-
-**Agency Information**
-+ First Name
-+ Last Name
 
 ### _Reservation Confirmation_: This service allows the confirmation of a reservation by clicking the Confirm Reservation button on the reservation detail screen.
 A reservation must be confirmed after the payment has been made or once the reservation is finalized. 
