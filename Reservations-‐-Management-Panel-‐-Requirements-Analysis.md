@@ -270,14 +270,15 @@ When all radio buttons are selected, the check-out process is considered complet
 + If there is any information that needs to be noted during check-out, it should be entered in the description field.
 Using the description field is optional.
 
-### _Room StatusesByDays_: This screen is used by hotel management or authorized personnel to view the current status of all rooms on the present date.
+### _Room Statuses_: This screen is used by hotel management or authorized personnel to view the current status of all rooms on the present date.
 There should be individual tiles or boxes representing each room, and these tiles should be color-coded to indicate the room’s reservation status.
 Each tile should display the room number and, if applicable, the guest’s full name for the current day.
 If the room is reserved but the guest has not yet checked in, the reservation holder’s name should be displayed instead.
 
 When a user clicks on any room, the system should display that room’s monthly reservation schedule — showing the reservation status for the current and the next 30 days.
 This helps hotel management analyze room occupancy patterns and develop marketing strategies or operational action plans accordingly.
-From this screen, management should be able to access various statistical reports and data visualizations, including:
+
+### _Room Statuses Report_: From this screen, management should be able to access various statistical reports and data visualizations, including:
 
 + A. Occupancy & Revenue Analytics
      - Monthly Room Occupancy Rates
