@@ -268,42 +268,42 @@ This helps hotel management analyze room occupancy patterns and develop marketin
 From this screen, management should be able to access various statistical reports and data visualizations, including:
 
 + A. Occupancy & Revenue Analytics
-Monthly Room Occupancy Rates
-Seasonal Occupancy Comparison (summer/winter trends)
-Average Daily Rate (ADR) and Revenue per Available Room (RevPAR)
-Total Revenue Breakdown (room, restaurant, spa, meeting hall, etc.)
-Revenue Forecast vs. Actual Comparison
+     - Monthly Room Occupancy Rates
+     - Seasonal Occupancy Comparison (summer/winter trends)
+     - Average Daily Rate (ADR) and Revenue per Available Room (RevPAR)
+     - Total Revenue Breakdown (room, restaurant, spa, meeting hall, etc.)
+     - Revenue Forecast vs. Actual Comparison
 
 + B. Guest & Reservation Insights
-Guest Origin Distribution (by country or city)
-Reservation Source Breakdown (hotel website, travel agency, phone, OTA, etc.)
-Guest Type Ratio (individual, group, family, business, agency)
-New vs. Returning Guests Ratio
-Booking Lead Time (days between booking and check-in date)
+     - Guest Origin Distribution (by country or city)
+     - Reservation Source Breakdown (hotel website, travel agency, phone, OTA, etc.)
+     - Guest Type Ratio (individual, group, family, business, agency)
+     - New vs. Returning Guests Ratio
+     - Booking Lead Time (days between booking and check-in date)
 
 + C. Time & Behavior-Based Reports
-Check-in / Check-out Heatmap (time-based activity chart)
-Length of Stay Distribution
-Cancellation and No-Show Trends
-Peak and Low Occupancy Days Visualization
+     - Check-in / Check-out Heatmap (time-based activity chart)
+     - Length of Stay Distribution
+     - Cancellation and No-Show Trends
+     - Peak and Low Occupancy Days Visualization
 
 + D. Financial & Performance Indicators
-Payment Method Distribution (credit card, cash, online, etc.)
-Discount Impact on Revenue
-Cancellation-Related Revenue Loss
-Monthly Profit Margin Overview
+     - Payment Method Distribution (credit card, cash, online, etc.)
+     - Discount Impact on Revenue
+     - Cancellation-Related Revenue Loss
+     - Monthly Profit Margin Overview
 
 + E. Operational Efficiency Reports
-Room Maintenance & Out-of-Service Statistics
-Housekeeping Workload Distribution
-Staff Utilization Rate
-Utility Consumption vs. Occupancy Ratio
+     - Room Maintenance & Out-of-Service Statistics
+     - Housekeeping Workload Distribution
+     - Staff Utilization Rate
+     - Utility Consumption vs. Occupancy Ratio
 
 + F. Guest Satisfaction & Feedback Reports
-Guest Satisfaction Score Over Time
-Most Common Complaint Categories
-Service Rating Comparison (cleaning, food, front desk, etc.)
-Review Platform Ratings (TripAdvisor, Booking.com, Google Reviews)
+     - Guest Satisfaction Score Over Time
+     - Most Common Complaint Categories
+     - Service Rating Comparison (cleaning, food, front desk, etc.)
+     - Review Platform Ratings (TripAdvisor, Booking.com, Google Reviews)
 
 A “Reporting” or “Analytics” button should open a separate dashboard where these insights are visualized using bar charts, pie charts, heatmaps, and line graphs.
 The reporting system should allow time filtering (daily, weekly, monthly, yearly) and exporting data to PDF or Excel formats.
