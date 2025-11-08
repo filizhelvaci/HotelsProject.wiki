@@ -1,16 +1,16 @@
-### _Reservation Listing_: On this screen, reservations will be listed using the fields listed below. I also need to be able to filter reservations using the filter fields provided below. Displaying the reservation status in the reservation list is necessary for staff to track reservations.
+### _Reservation Listing_: On this screen, listings will be made using the fields below. Additionally, reservations should be filterable using the filter fields. Sorting should be possible according to the provided fields. To allow staff to track reservations, the reservation status must be displayed in the reservation list.
 
 **Display Fields**
 + Agent (First Name + Last Name)
-+ Booker (First Name + Last Name)
++ Reservation Owner (First Name + Last Name)
 + Room Number (or Room Numbers)
 + Total Guest Count (Adult + Child)
-+ PNR Number
++ Reservation Code
 + Check-in Date
 + Check-out Date
-+ Status
-+ Created Date
-+ Updated Date
++ Reservation Status
++ Creation Date
++ Update Date
 
 **Reservation Statuses**
 + Create
@@ -20,35 +20,36 @@
 + Cancel
 
 **Filtering Fields**
-+ Booker's Last Name:
++ Reservation Owner’s Last Name:
 Text Search
-Search must be at least 1 character and at most 20 characters.
-+ Booking Status:
+The search must contain at least 1 character and at most 20 characters.
++ Reservation Status:
 Multiple Selection
-Multiple selections must be made from the drop-down list.
+Multiple selections must be made from the dropdown list.
 + Room Number:
 Multiple Selection
-Multiple selections must be made from the drop-down list. Direct room numbers are also allowed.
+Multiple selections must be made from the dropdown list. Direct room number input is also allowed.
 + Room Type:
 Multiple Selection
-Multiple selections must be made from the drop-down list.
-+ PNR Number
+Multiple selections must be made from the dropdown list.
++ Reservation Code:
 Text Search
-Searchs must be at least 1 character and at most 6 characters.
+Searches must contain at least 1 character and at most 6 characters.
 + Agent:
 Text Search
-Searchs must be at least 1 character and at most 20 characters.
+Searches must contain at least 1 character and at most 20 characters.
 + Check-in Date:
 Must be a date selected from the calendar.
-If only the check-in date is selected, only bookings scheduled for check-in on that day should be displayed.
+If only the check-in date is selected, only the reservations planned to check in on that day should be displayed.
 + Check-out Date:
 Must be a date selected from the calendar.
-If only the check-out date is selected, only bookings scheduled for check-out on that day should be displayed. If both check-in and check-out dates are selected, only bookings matching those two dates should be listed.
+If only the check-out date is selected, only the reservations planned to check out on that day should be displayed.
+If both check-in and check-out dates are selected, all reservations with stays between these two dates should be listed.
 
 **Sort Fields**
-+ Created Date: The date the reservation was made. By default, it should be sorted from newest to oldest.
-+ Reservation Check-in Date: The check-in date at the hotel where the reservation was made. By default, it should be sorted from newest to oldest.
-+ Booker Name and Lastname :Sort from A to Z based on the reservation's first and last names.
++ Creation Date: The date the reservation was made. By default, it should be sorted from newest to oldest.
++ Reservation Check-in Date: The date of the guest’s check-in to the hotel. By default, it should be sorted from newest to oldest.
++ Reservation Owner’s First and Last Name: Sort alphabetically from A to Z according to the agent’s first and last name.
 
 ### _Reservation ByDays_: This screen is used by hotel management or authorized personnel to view monthly reservations and room occupancy rates and develop marketing strategies accordingly. The screen will contain the following fields. Each room should have a square, and the square should be colored according to the reservation status. Clicking on the square representing the room should display the room's reservation details.
 
@@ -61,6 +62,7 @@ If only the check-out date is selected, only bookings scheduled for check-out on
 + Room Type
 + Room Status ()
 + Reservation Status
+
 ### _Reservation Details_: The details of the reservation selected from the reservation list should be displayed on the screen along with the following information. This screen should display the reservation owner information, reservation employee information, reserved room information, the name and surname of the responsible adult occupying the room, the number of adults staying in each room, the number of children, and the reservation information.
 
 **Reservation Information**
@@ -94,45 +96,13 @@ If only the check-out date is selected, only bookings scheduled for check-out on
 + Number of Children
 + Children's Ages
 
-### _Reservation Details_: On the main reservation screen, there should be a field for entering the PNR number of the reservation whose details you want to view. When you click the Find Reservation button with the PNR number entered in this field, the reservation information should be displayed with the following information: reservation owner information, reservation employee information, reserved room information, the name and surname of the responsible adult occupying this room, the number of adults staying in each room, the number of children, and reservation information.
-
-**Reservation Information**
-+ Check-in Date
-+ Check-out Date
-+ Status
-+ PNR Number
-+ Creation Date
-+ Creator
-+ Updated Date
-+ Updated By
-
-**Representative Information**
-+ First Name
-+ Last Name
-
-**Reservation Owner Information**
-+ First Name
-+ Last Name
-+ Phone Number
-+ Email
-
-**Room Information (Per Room)**
-+ Room Number
-+ Room Type
-
-**Guest Information (Per Room)**
-+ First Name
-+ Last Name
-+ Number of Adults
-+ Number of Children
-+ Children's Ages
-
-### _Reservation Status Changes_: On the main reservation screen, we need to be able to view all changes and status changes made to a reservation using the reservation's PNR number. To do this, there should be a "Show reservation date" button. Next to this button, there should be a field for entering the PNR number. The PNR number should be entered as a 6 character, using only letters and numbers. All changes and updates related to the reservation for this PNR number should be displayed on this screen.
-This screen can be used to notify the reservation owner or resolve any issues with the reservation.
-For each change, there should be a field for explaining the necessity of the change and the reason or outcome.This field must be at least 3 words long.
+### _Reservation Status Changes_: There should be a “Get Reservation Status Changes” button on the reservation detail screen. When clicked, all changes and updates related to the reservation should be displayed on this screen.
+This screen can be used to inform the reservation owner or to resolve issues related to the reservation.
+For each change, there must be a description field explaining the necessity, reason, or result of the change.
+This field should be mandatory for reservation cancellations, confirmation and updates, and optional for Check-In and Check-Out status changes.
 
 **Reservation Status Changes**
-+ PNR Number
++ Reservation Code
 + Description
 + Old Status
 + New Status
@@ -142,11 +112,11 @@ For each change, there should be a field for explaining the necessity of the cha
 ### _Finding Available Rooms for Reservations_: This screen is used by hotel staff when creating a reservation on the main reservation page.
 
 **Requirements for Reservations**  
-+ There should be a field at the top of the screen displaying the dates of the day after the current date and the day after. Clicking this field will open a calendar. The check-in date must always be before the check-out date, and dates before the current date should not be selected.
-+ After entering the dates, next to the date information, there should be a field where you can increase the number of guests and the number of rooms. Clicking this field will open this form. There should be a drop-down list for selecting the number of adults and children. The total number of adults cannot exceed 10, and the number of children cannot exceed 5. If the number of children is greater than 0, each child must select their age from a drop-down list. The minimum age is 0 and the maximum age is 17.
-+ Prices are determined by the children's ages. The age of the children and the option to bring an extra bed are also important. Children ages 0-4 stay free, and a crib is available. Children ages 4-12 are half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12-18 are charged full price and must have sufficient beds in the room.
-+ Rooms should be added using the "Add Room" button. If a room is added, the number of guests should be entered, ensuring that at least one adult is included in the room. Once the number of rooms and occupancy is complete, close the form by clicking the "OK" button. A summary of the form information, including the number of rooms and the number of guests, should be displayed next to the date field.
-+ If the booker has any special requests for the rooms, they should inform the agent. The special requests form for rooms should be opened and filled out, with options such as:
++ At the top of the screen, there should be a field displaying the dates for the day after the current date and the following day. When you click this field, a calendar should open. The check-in date must always be before the check-out date, and dates earlier than the current date should not be selectable.
++ After entering the dates, there should be a section next to the date information where you can increase the number of guests and rooms. When this area is clicked, a form should open. There should be dropdown lists to select the number of adults and children. The total number of adults cannot exceed 10, and the number of children cannot exceed 5. If the number of children is greater than 0, there should be dropdown lists to select the age of each child, and an age must be selected for every child. The minimum age is 0, and the maximum is 17.
++ Prices are determined based on the ages of the children. The children’s ages and the option to request an extra bed are also important. Children aged 0–4 can stay for free and a baby cot is available. Children aged 4–12 stay at half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12–18 are charged the full rate, and there must be enough beds in the room to accommodate them.
++ Rooms should be added using the “Add Room” button. When adding a room, the number of guests must be entered in a way that ensures at least one adult per room. After setting the room count and occupancy, click the “Confirm” button to close the form. Next to the date field, a summary of the form information, including the number of rooms and guests, should be displayed.
++ If the person making the reservation has special requests related to the rooms, they should inform the agent. The special request form for rooms should open with the following options and must be filled in accordingly:
     - Rooms must be adjacent to each other
     - Rooms must be on the same floor
     - Rooms must have a work desk
@@ -158,8 +128,8 @@ For each change, there should be a field for explaining the necessity of the cha
 **Parameter Fields**
 + Check-in Date
 + Check-out Date
-+ Number of Guests (Adults + Children (1-17))
-+ Number of Room 
++ Guest Count (Adults + Children (1-17))
++ Room Count
 
 **Filtering Fields**
 + Adjacent rooms (n number)
@@ -171,7 +141,7 @@ For each change, there should be a field for explaining the necessity of the cha
 **Room Type Information**
 + Room Type Name
 + Room Type Price
-+ Number of Occupants
++ Guest Count
 + Room Size
 
 **Room Information**
@@ -179,34 +149,36 @@ For each change, there should be a field for explaining the necessity of the cha
 + Room Numbers
 + Floors
 
-When you click on the room you want to detail among the listed rooms, the Room Details screen should open.Clicking on the room you want to detail within the listed rooms should open the Room Details screen. If the rooms to be reserved are selected for each room and the booker approves, the next step is to click the "Create Reservation" button. A screen opens where you can enter the necessary payment method, room responsible adult information, and booker information for the reservation.
+When you click on a room from the listed rooms to view its details, the Room Detail screen should open.
+If the rooms to be reserved have been selected and the person making the reservation has confirmed, the next step is to click the “Create Reservation” button.A screen will then open where you can enter the required payment method, the information of the responsible adult for the room, and the details of the person making the reservation.
 
-### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The booker's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.
+### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The reservation owner's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.
 
++ There must be at least one adult in each room
 + The first and last name of an adult guest must be entered for each room booked.
 + The age information of any children staying in the room must also be entered.
 + The reservation status must be "created."
 
 **Rules:**
-+ The same person cannot make multiple reservations for the same date range.
-+ The reservation owner (booker) can also be a guest.
-+ A unique reservation code (PNR) must be generated for each reservation.
++ The same reservation Owner cannot make multiple reservations for the same date range.
++ The reservation owner can also be a guest.
++ A unique reservation code must be generated for each reservation.
 + Once the reservation is successfully created, a message confirming the reservation should appear on the screen.
-+ After the reservation is created, an email containing the reservation information should be sent to the guest's email address. If payment is to be made upon arrival at the hotel, the PNR number sent to the email address must be requested from the booker. If the PNR number is provided, the reservation must be confirmed.If the PNR number is not provided correctly, the email address must be checked and resubmitted. This process cannot be repeated more than three times. The reservation will be cancelled.
++ After the reservation is created, an email containing the reservation information should be sent to the guest's email address. If payment is to be made upon arrival at the hotel, the Reservation Code sent to the email address must be requested from the booker. If the Reservation Code is provided, the reservation must be confirmed.If the Reservation Code is not provided correctly, the email address must be checked and resubmitted. This process cannot be repeated more than three times. The reservation will be cancelled.
 
 **Reservation Information**
 + Check-in Date
 + Check-out Date
-+ Number of Adults
-+ Number of Children
-+ Number of Rooms
++ Adult Count
++ Kid Count
++ Room Count
 + Reservation Date
 
 **Agent Information**
 + First Name
 + Last Name
 
-**Booker Information**
+**Reservation Owner Information**
 + First Name
 + Last Name
 + Phone Number
@@ -219,7 +191,7 @@ When you click on the room you want to detail among the listed rooms, the Room D
 + Room Number
 + First Name
 + Last Name
-+ Number of Adults
++ Adult Count
 + Children's Ages
 
 ### _Reservation Update_: Clicking the Update button on the reservation details screen will update the reservation on the same screen. However, only permitted fields can be changed. Room and date changes are not permitted here. This requires creating a new reservation. This allows you to change the room attendant's name, surname, number and ages of children, and the number of adults in each room. This allows you to change the fields allowed on the form. For these changes, contact the hotel representative and provide the reason or necessity for the change in the description field. Each change should be added to the reservation history with an explanation. If you wish to change reservation dates or rooms, you must follow the steps for creating a new reservation.
@@ -243,26 +215,57 @@ When you click on the room you want to detail among the listed rooms, the Room D
 + First Name
 + Last Name
 
-### _Reservation Confirmation_: This service completes the reservation confirmation process by clicking the Confirm button on the details screen. The reservation must be confirmed after the reservation payment is made or the reservation is finalized.
+### _Reservation Confirmation_: This service allows the confirmation of a reservation by clicking the Confirm Reservation button on the reservation detail screen.
+A reservation must be confirmed after the payment has been made or once the reservation is finalized. 
 
-+ Confirmation is required to verify payment and confirm the reservation.
-+ If the reservation is not confirmed, check-in will not be permitted.
-+ Description is a required field and must be at least 30 characters long.
-+ The agent must enter the payment or confirmation note for reservation confirmation.
+For guests who will make the payment at the hotel, the Reservation Code sent via email must be requested.
+If the provided code is correct, the confirmation process is completed. Otherwise, the email address should be verified, and the code should be resent.
+This process cannot be repeated more than three times.
+If the code remains incorrect, the reservation must be canceled, and during the cancellation process, an explanation must be added indicating that the reservation could not be confirmed.
 
-### _Reservation Cancellation_: This service is used to cancel a previously made reservation. Clicking the Cancel Reservation button on the reservation details screen opens a form for entering a description. After entering a description, click the Cancel Reservation button to complete the process. Alternatively, click the Close button to close the Cancellation Description screen. In case of a cancellation request, it is mandatory to include the reason for the cancellation as an explanation. A cancellation notification will be sent to the reservation owner via email. For confirmed reservation cancellations, the full amount is non-refundable.
+If the payment is not to be made at the hotel, the reservation should be confirmed after the payment is completed.
+To perform the reservation confirmation, the reservation must already be created.
+No confirmation should be made in any other reservation status (e.g., if the guest has already checked in or the reservation has been canceled).
 
-+ If a confirmed reservation is canceled up to one week before the check-in date, ninety percent of the amount will be refunded.
-+ If a confirmed reservation is canceled one week or less before the check-in date, eighty percent of the amount will be refunded.
-+ If a confirmed and checked-in guest wishes to cancel the reservation, only half of the remaining amount, excluding the day of stay, will be refunded.
-+ An explanation is required regarding the reservation cancellation. After the above checks for reservation cancellation are completed, the reservation holder will be notified and, if approved, the reservation will be canceled.
+If the reservation is not confirmed, no check-in, check-out, or new reservation creation can be performed.
+Once the reservation is confirmed, it can be updated, canceled, or checked in.
+To confirm the reservation, either agent approval or completion of the payment process is required.
 
-### _Reservation Check-in_: This service is used to determine the status of a guest's reservation by clicking the "Check-in" button on the Reservation details screen when they check in.
+The description field is mandatory and must be at least 30 characters long. Predefined sentences can be used for this purpose (e.g., “Reservation confirmation was provided via email.”, “Reservation confirmation was completed after payment.”).
 
-+ If there are multiple room reservations, it is marked if guests have arrived in all rooms. Guests of all rooms must wait for this check-in. However, the name and surname of the responsible person, which is updated with each guest's arrival, must be entered in the description field.
-+ If there is any detail or an extreme situation regarding the guest's check-in, it must be added in the description field.
+### _Reservation Cancellation_: This service is used to cancel a previously made reservation. When the Cancel Reservation button is clicked on the reservation detail screen, a form will open to enter a description.
+After entering the description, you can complete the process by clicking the Cancel Reservation button, or close the cancellation form by clicking the Close button.
+When a cancellation request is made, it is mandatory to provide the reason for the cancellation as a description.
+An email notification of the cancellation will be sent to the reservation owner.
+For confirmed reservations, the full amount will not be refunded.
+Once a reservation is canceled, it cannot be recreated with the same Reservation Code, and no check-in, check-out, or update operations can be performed.
 
-### _Reservation Check-out_: This service is used to indicate the status of a guest's reservation by clicking the "Check-out" button on the Reservation details screen when they check out.
++ If a confirmed reservation is canceled up to one week before the check-in date, 95% of the amount will be refunded.
++ If a confirmed reservation is canceled within one week or less before the check-in date, 80% of the amount will be refunded.
++ If a checked-in guest wishes to cancel their reservation, only half of the remaining amount, excluding the stay days, will be refunded.
++ A cancellation explanation must be provided. After the above checks are completed, the reservation owner will be informed, and the reservation will be canceled once confirmation is received.
 
-+ If multiple rooms have been checked in, all rooms must be vacated upon check-out. However, if each room leaves at different times, the check-out times and the names and surnames of the room managers must be entered in the description field each time. When all rooms have been checked out, the "Checkout" button should be used.
-+ If there is any information that needs to be noted upon checkout, this information should be entered in the description field.
+### _Reservation Check-in_: This service is used to indicate that a guest has checked in by clicking the "Check-In" button on the reservation detail screen.
+For a reservation to be checked in, it must first be confirmed.
+If a reservation has already been checked out or canceled, check-in cannot be performed.
+If the reservation has been created but not confirmed, it must first be pre-approved, and only then can the check-in process be completed.
+
++ If the reservation includes multiple rooms, each room should have a radio button in the room details section for selection.
+When each responsible adult for a room arrives at the hotel, the corresponding radio button should be checked.
+Once all radio buttons are checked, the check-in process is considered complete.
+
++ If the reservation is not confirmed, these radio buttons should be disabled.
+
++ The description field during the check-in process is optional.
+It can be used if the guest has any special notes or requests to be recorded.
+
+### _Reservation Check-out_: This service is used when a guest is checking out by clicking the "Check-Out" button on the reservation details screen to update the reservation status.
+The guest must have already checked in, or if the guest has remaining reserved days but wishes to leave the hotel earlier, the remaining days must first be canceled before performing the check-out process.
+In any other case, check-out cannot be completed.
+Once check-out is completed, the reservation can no longer be checked in, confirmed, or created again.
+
++ If the reservation includes multiple rooms and check-in has been completed, all rooms must be vacated during check-out.
+For this purpose, after check-in, the radio buttons used for check-in should be replaced with check-out radio buttons, and each should be marked once the room is vacated.
+When all radio buttons are selected, the check-out process is considered complete
++ If there is any information that needs to be noted during check-out, it should be entered in the description field.
+Using the description field is optional.
