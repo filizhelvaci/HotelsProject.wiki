@@ -51,18 +51,6 @@ If both check-in and check-out dates are selected, all reservations with stays b
 + Reservation Check-in Date: The date of the guest’s check-in to the hotel. By default, it should be sorted from newest to oldest.
 + Reservation Owner’s First and Last Name: Sort alphabetically from A to Z according to the agent’s first and last name.
 
-### _Reservation ByDays_: This screen is used by hotel management or authorized personnel to view monthly reservations and room occupancy rates and develop marketing strategies accordingly. The screen will contain the following fields. Each room should have a square, and the square should be colored according to the reservation status. Clicking on the square representing the room should display the room's reservation details.
-
-**Viewing Areas**
-+ Days of the Month (from 1 to 31 as tab)
-
-**For Each Room**
-+ Floor
-+ Room Number
-+ Room Type
-+ Room Status ()
-+ Reservation Status
-
 ### _Reservation Details_: The details of the reservation selected from the reservation list should be displayed on the screen along with the following information. This screen should display the reservation owner information, reservation employee information, reserved room information, the name and surname of the responsible adult occupying the room, the number of adults staying in each room, the number of children, and the reservation information.
 
 **Reservation Information**
@@ -269,3 +257,53 @@ For this purpose, after check-in, the radio buttons used for check-in should be 
 When all radio buttons are selected, the check-out process is considered complete
 + If there is any information that needs to be noted during check-out, it should be entered in the description field.
 Using the description field is optional.
+
+### _Room StatusesByDays_: This screen is used by hotel management or authorized personnel to view the current status of all rooms on the present date.
+There should be individual tiles or boxes representing each room, and these tiles should be color-coded to indicate the room’s reservation status.
+Each tile should display the room number and, if applicable, the guest’s full name for the current day.
+If the room is reserved but the guest has not yet checked in, the reservation holder’s name should be displayed instead.
+
+When a user clicks on any room, the system should display that room’s monthly reservation schedule — showing the reservation status for the current and the next 30 days.
+This helps hotel management analyze room occupancy patterns and develop marketing strategies or operational action plans accordingly.
+From this screen, management should be able to access various statistical reports and data visualizations, including:
+
++ A. Occupancy & Revenue Analytics
+Monthly Room Occupancy Rates
+Seasonal Occupancy Comparison (summer/winter trends)
+Average Daily Rate (ADR) and Revenue per Available Room (RevPAR)
+Total Revenue Breakdown (room, restaurant, spa, meeting hall, etc.)
+Revenue Forecast vs. Actual Comparison
+
++ B. Guest & Reservation Insights
+Guest Origin Distribution (by country or city)
+Reservation Source Breakdown (hotel website, travel agency, phone, OTA, etc.)
+Guest Type Ratio (individual, group, family, business, agency)
+New vs. Returning Guests Ratio
+Booking Lead Time (days between booking and check-in date)
+
++ C. Time & Behavior-Based Reports
+Check-in / Check-out Heatmap (time-based activity chart)
+Length of Stay Distribution
+Cancellation and No-Show Trends
+Peak and Low Occupancy Days Visualization
+
++ D. Financial & Performance Indicators
+Payment Method Distribution (credit card, cash, online, etc.)
+Discount Impact on Revenue
+Cancellation-Related Revenue Loss
+Monthly Profit Margin Overview
+
++ E. Operational Efficiency Reports
+Room Maintenance & Out-of-Service Statistics
+Housekeeping Workload Distribution
+Staff Utilization Rate
+Utility Consumption vs. Occupancy Ratio
+
++ F. Guest Satisfaction & Feedback Reports
+Guest Satisfaction Score Over Time
+Most Common Complaint Categories
+Service Rating Comparison (cleaning, food, front desk, etc.)
+Review Platform Ratings (TripAdvisor, Booking.com, Google Reviews)
+
+A “Reporting” or “Analytics” button should open a separate dashboard where these insights are visualized using bar charts, pie charts, heatmaps, and line graphs.
+The reporting system should allow time filtering (daily, weekly, monthly, yearly) and exporting data to PDF or Excel formats.
