@@ -20,7 +20,7 @@ Once you've added rooms and entered the number of guests, click the "OK" button 
 
 **Special Requests Action for Reservations**
 
-- There should be a Special Requests section next to the area where the number of rooms and guests are displayed. Clicking this should open a form. In this form, users can select requests such as: - Rooms should be adjacent to each other, - Rooms should be on the same floor, - Rooms should have a desk, - Rooms should have a private safe, - Rooms should have a smart TV. Once the selection is complete, click OK and close the form.
+- There should be a Special Requests section next to the area where the number of rooms and guests are displayed. Clicking this should open a form. In this form, users can select requests such as:- Rooms should be on the same floor, click OK and close the form.
 
 **Room Selection Action for Reservations**
 
