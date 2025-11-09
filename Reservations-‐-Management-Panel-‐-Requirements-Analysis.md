@@ -270,27 +270,19 @@ When all radio buttons are selected, the check-out process is considered complet
 + If there is any information that needs to be noted during check-out, it should be entered in the description field.
 Using the description field is optional.
 
-### _Room Statuses_: This screen is used by hotel management or authorized personnel to view the current status of all rooms on the present date.
-There should be individual tiles or boxes representing each room, and these tiles should be color-coded to indicate the room’s reservation status.
-Each tile should display the room number and, if applicable, the guest’s full name for the current day.
-If the room is reserved but the guest has not yet checked in, the reservation holder’s name should be displayed instead.
-
-When a user clicks on any room, the system should display that room’s monthly reservation schedule — showing the reservation status for the current and the next 30 days.
-This helps hotel management analyze room occupancy patterns and develop marketing strategies or operational action plans accordingly.
-
 ### _Room Statuses Report_: From this screen, management should be able to access various statistical reports and data visualizations, including:
 
 + A. Occupancy & Revenue Analytics
      - Monthly Room Occupancy Rates
      - Seasonal Occupancy Comparison (summer/winter trends)
      - Average Daily Rate (ADR) and Revenue per Available Room (RevPAR)
-     - Total Revenue Breakdown (room, restaurant, spa, meeting hall, etc.)
+     - Total Revenue Breakdown (As Room Type)
      - Revenue Forecast vs. Actual Comparison
 
 + B. Guest & Reservation Insights
      - Guest Origin Distribution (by country or city)
-     - Reservation Source Breakdown (hotel website, travel agency, phone, OTA, etc.)
-     - Guest Type Ratio (individual, group, family, business, agency)
+     - Reservation Source Breakdown (hotel website, phone, OTA, etc.)
+     - The Ratio Of The Number Of Guests Staying
      - New vs. Returning Guests Ratio
      - Booking Lead Time (days between booking and check-in date)
 
@@ -301,22 +293,8 @@ This helps hotel management analyze room occupancy patterns and develop marketin
      - Peak and Low Occupancy Days Visualization
 
 + D. Financial & Performance Indicators
-     - Payment Method Distribution (credit card, cash, online, etc.)
-     - Discount Impact on Revenue
+     - Payment Method Distribution (credit card, cash)
      - Cancellation-Related Revenue Loss
-     - Monthly Profit Margin Overview
-
-+ E. Operational Efficiency Reports
-     - Room Maintenance & Out-of-Service Statistics
-     - Housekeeping Workload Distribution
-     - Staff Utilization Rate
-     - Utility Consumption vs. Occupancy Ratio
-
-+ F. Guest Satisfaction & Feedback Reports
-     - Guest Satisfaction Score Over Time
-     - Most Common Complaint Categories
-     - Service Rating Comparison (cleaning, food, front desk, etc.)
-     - Review Platform Ratings (TripAdvisor, Booking.com, Google Reviews)
 
 A “Reporting” or “Analytics” button should open a separate dashboard where these insights are visualized using bar charts, pie charts, heatmaps, and line graphs.
 The reporting system should allow time filtering (daily, weekly, monthly, yearly) and exporting data to PDF or Excel formats.
