@@ -105,10 +105,7 @@ This field should be mandatory for reservation cancellations, confirmation and u
 + Prices are determined based on the ages of the children. The children’s ages and the option to request an extra bed are also important. Children aged 0–4 can stay for free and a baby cot is available. Children aged 4–12 stay at half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12–18 are charged the full rate, and there must be enough beds in the room to accommodate them.
 + Rooms should be added using the “Add Room” button. When adding a room, the number of guests must be entered in a way that ensures at least one adult per room. After setting the room count and occupancy, click the “Confirm” button to close the form. Next to the date field, a summary of the form information, including the number of rooms and guests, should be displayed.
 + If the person making the reservation has special requests related to the rooms, they should inform the agent. The special request form for rooms should open with the following options and must be filled in accordingly:
-    - Rooms must be adjacent to each other
     - Rooms must be on the same floor
-    - Rooms must have a work desk
-    - Rooms must have a private safe.
 
 **Room Fetching Action**
 + When you click the "Fetch Rooms" button, another screen should open. At the top of this screen, there should be room numbers and tabs for those rooms. Each room tab should list rooms with the desired room features (check-in date, check-out date, number of guests, and special requests). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room you wish to book will have a separate list of available rooms. Each listing should also display the number of rooms by room type, room numbers, and floors.
