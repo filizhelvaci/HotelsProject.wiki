@@ -57,7 +57,7 @@ If both check-in and check-out dates are selected, all reservations with stays b
 + Check-in Date
 + Check-out Date
 + Status
-+ PNR Number
++ Reservation Code
 + Created Date
 + Created By
 + Updated Date
@@ -67,7 +67,7 @@ If both check-in and check-out dates are selected, all reservations with stays b
 + First Name
 + Last Name
 
-**Booker Information**
+**Reservation Owner Information**
 + First Name
 + Last Name
 + Phone Number
@@ -117,10 +117,7 @@ This field should be mandatory for reservation cancellations, confirmation and u
 + Room Count
 
 **Filtering Fields**
-+ Adjacent rooms (n number)
 + Rooms on the same floor
-+ Private Safe
-+ Desk
 
 **Viewing Areas**
 **Room Type Information**
