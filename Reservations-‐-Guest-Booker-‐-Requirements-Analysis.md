@@ -25,15 +25,32 @@ Once you've added rooms and entered the number of guests, click the "OK" button 
 **Room Selection Action for Reservations**
 
 - Next to the fields for dates, number of rooms, and number of guests, there should be a "Check Rooms and Prices" button.
-Clicking this button should take you to another screen, where you should see buttons representing the number of rooms selected. Click the button for the room you want to select. The list should be filtered based on the number of adults and children you provide, as well as any special requests, and the available rooms should be listed.
-- The first room button should be selected by default. The rooms that meet the desired features for this room should be listed.
-- Each listed room should display its price, occupancy, room type, and reservation button.
+
+Clicking this button will take you to another screen where you'll see buttons indicating the number of rooms you've selected. Click the button for the room you want to select. The list should be filtered based on the number of adults and children you specified, as well as any special requests, and only available rooms should be listed.
+
+- The first room button should be selected by default. Rooms with the desired features for this room should be listed.
+- The following information is displayed above each listed room:
+
+**Display Field(For Each Room)**
+- Price
+- Room Type
+- Room Details button
+- Select Room button
 
 **Viewing Details of Rooms Listed for Reservation**
 
 - Clicking the room details button below the room you want to view details of should open a screen displaying the room's details.
 - This screen should display information such as the room's features (assets), the number of guests staying, the room size, the room services provided, and the room's price.
 - The room details window should include a reservation button. After viewing the details, you can make a reservation. If you don't want to make a reservation and instead view another room, you can close the screen by clicking the close button.If you've added more than one room, you must select the room from the other room(s).
+
+**Room Details**
+**Display Fields**
+- Price
+- Room Type Name
+- Room Type Description
+- Room Size (m²)
+- Number of Guests Occupying the Room
+- Room Assets
 
 After selecting the number of rooms to reserve, the reservation automatically proceeds to the Reservation Completion screen.
 
