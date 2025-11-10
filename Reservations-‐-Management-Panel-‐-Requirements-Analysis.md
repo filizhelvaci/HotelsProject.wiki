@@ -132,7 +132,7 @@ This field should be mandatory for reservation cancellations, confirmation and u
 + Floors
 
 When you click on a room from the listed rooms to view its details, the Room Detail screen should open.
-If the rooms to be reserved have been selected and the person making the reservation has confirmed, the next step is to click the “Create Reservation” button.A screen will then open where you can enter the required payment method, the information of the responsible adult for the room, and the details of the person making the reservation.
+If the rooms to be reserved have been selected and the person making the reservation has confirmed, the next step is to click the “Continue Reservation” button.A screen will then open where you can enter the required payment method, the information of the responsible adult for the room, and the details of the person making the reservation.
 
 ### _Create Reservation_: This screen is used to create a reservation with the selected room(s), the check-in and check-out dates used in room selection, and the number of adults and children. The reservation owner's first and last name, phone number, email address, country, city, and address are also required on this screen. The agent's first and last name are required. For each room, the room number, the first and last name of the adult responsible for that room, and the ages of any children staying in the room are required.When creating a reservation, if a reservation is made for only one room, the reservation holder information for that room must be entered in the guest name and surname field.
 
