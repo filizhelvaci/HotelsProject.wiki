@@ -104,8 +104,7 @@ This field should be mandatory for reservation cancellations, confirmation and u
 + After entering the dates, there should be a section next to the date information where you can increase the number of guests and rooms. When this area is clicked, a form should open. There should be dropdown lists to select the number of adults and children. The total number of adults cannot exceed 10, and the number of children cannot exceed 5. If the number of children is greater than 0, there should be dropdown lists to select the age of each child, and an age must be selected for every child. The minimum age is 0, and the maximum is 17.
 + Prices are determined based on the ages of the children. The children’s ages and the option to request an extra bed are also important. Children aged 0–4 can stay for free and a baby cot is available. Children aged 4–12 stay at half price, and if there are not enough beds in the room, an extra bed must be provided. Children aged 12–18 are charged the full rate, and there must be enough beds in the room to accommodate them.
 + Rooms should be added using the “Add Room” button. When adding a room, the number of guests must be entered in a way that ensures at least one adult per room. After setting the room count and occupancy, click the “Confirm” button to close the form. Next to the date field, a summary of the form information, including the number of rooms and guests, should be displayed.
-+ If the person making the reservation has special requests related to the rooms, they should inform the agent. The special request form for rooms should open with the following options and must be filled in accordingly:
-    - Rooms must be on the same floor
++ If the reservation owner requests that the rooms be on the same floor, these special requests must be stated in the
 
 **Room Fetching Action**
 + When you click the "Fetch Rooms" button, another screen should open. At the top of this screen, there should be room numbers and tabs for those rooms. Each room tab should list rooms with the desired room features (check-in date, check-out date, number of guests, and special requests). Room availability inquiries should only be made for active rooms (i.e., not under maintenance or blocked). Each room you wish to book will have a separate list of available rooms. Each listing should also display the number of rooms by room type, room numbers, and floors.
@@ -179,14 +178,11 @@ If the rooms to be reserved have been selected and the person making the reserva
 ### _Reservation Update_: When the “Update” button on the reservation details screen is clicked, the update process begins on the same screen.
 If the reservation owner’s country, city, or address information, guest names, or children’s ages need to be changed, the updates can be made directly on this screen.
 
-If the dates need to be changed, the system must first check the availability of the same rooms for the new dates.
-For this purpose, an availability check screen should be displayed, showing available rooms based on the saved reservation details.
-If the same rooms are available for the new dates, those rooms should be selected, and the update should be completed using the “Update Reservation” button.
+If dates need to be changed, follow the reservation creation steps. First, enter the dates, number of guests, room numbers, and children's ages for each room. Any special requests should be marked. The rooms filtered according to these parameters should be shared with the reservation owner.
 
-If the same rooms are not available, alternative rooms should be shared with the reservation owner for approval.
-Once the approved rooms are selected, the reservation should be updated by clicking the “Update Reservation” button.
+After selecting the confirmed rooms, click the "Continue Update" button to update the reservation.
 
-When the update button is clicked, a new reservation should be created with the new rooms and dates, while the old reservation is canceled.
+When clicking the Update button, enter the guest names and surnames for each room. When creating a new reservation with the new rooms and dates, and the old reservation code, the old reservation must be canceled.
 If the previous reservation was already confirmed, the new reservation should also be automatically set to the confirmed status.
 The updated reservation can later be canceled, or if it remains confirmed, it can proceed with check-in.
 If the updated reservation is not yet confirmed, it must be confirmed either through payment or by fulfilling the required on-site payment conditions.
