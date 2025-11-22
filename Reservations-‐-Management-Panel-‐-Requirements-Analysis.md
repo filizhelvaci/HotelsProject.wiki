@@ -84,7 +84,7 @@ If both check-in and check-out dates are selected, all reservations with stays b
 + Number of Children
 + Children's Ages
 
-### _Reservation Status Changes_: There should be a “Get Reservation Status Changes” button on the reservation detail screen. When clicked, all changes and updates related to the reservation should be displayed on this screen.
+### _Reservation History_: There should be a “Get Reservation Status Changes” button on the reservation detail screen. When clicked, all changes and updates related to the reservation should be displayed on this screen.
 This screen can be used to inform the reservation owner or to resolve issues related to the reservation.
 For each change, there must be a description field explaining the necessity, reason, or result of the change.
 This field should be mandatory for reservation cancellations, confirmation and updates, and optional for Check-In and Check-Out status changes.
