@@ -2,7 +2,7 @@
 
 Hotel Reservation System was designed as an application where hotel personnel with different authorities can organize the operation of the hotel and customers who want to come to the hotel can make reservations.
 
-You can access Postman technical analysis [text](https://www.postman.com/filizkh/workspace/hotel-reserve/folder/32358530-3b710e6e-2f40-4053-baf1-c633445ebe36?action=share&source=copy-link&creator=32358530&active-environment=bb2492cd-763e-4cd0-9cb6-33cb00070c76).
+You can access Postman technical analysis [here](https://www.postman.com/filizkh/workspace/hotel-reserve/folder/32358530-3b710e6e-2f40-4053-baf1-c633445ebe36?action=share&source=copy-link&creator=32358530&active-environment=bb2492cd-763e-4cd0-9cb6-33cb00070c76).
 
 ## Reservation Service 🛎️
 
