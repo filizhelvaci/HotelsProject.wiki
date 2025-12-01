@@ -20,7 +20,7 @@ http://localhost:8087/api/v1/guest/available-rooms
 ---
 
 `POST` *findReservationSummary*
-http://localhost:8087/api/v1/guest/reservation/summary
+http://localhost:8087/api/v1/guest/reservation/summary/search
 
 - This endpoint will update the booking summary with each room selection.
 
@@ -34,7 +34,7 @@ http://localhost:8087/api/v1/guest/room/{id}
 ---
 
 `POST` *findReservationPaymentDetail*
-http://localhost:8087/api/v1/guest/reservation/payment-detail
+http://localhost:8087/api/v1/guest/reservation/payment/detail/search
 
 - This endpoint is the screen where payment details are displayed according to the selected rooms and given days.
 
