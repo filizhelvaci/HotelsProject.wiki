@@ -71,7 +71,7 @@ http://localhost:8087/api/v1/reservation/{id}
 `PATCH` *cancel*
 http://localhost:8087/api/v1/reservation/cancel/{id}
 
-- This cancels the reservation with the specified endpoint ID. Performs a soft delete. Sets the status to 'CANCELLED'. Kafka also publishes an event. The room becomes available for reservations again.
+- This cancels the reservation with the specified endpoint ID. Performs a soft delete. Sets the status to 'CANCELLED'.
 
 ---
 
@@ -79,20 +79,6 @@ http://localhost:8087/api/v1/reservation/cancel/{id}
 http://localhost:8087/api/v1/reservation/confirm/{id}
 
 - This ensures that the status of the reservation given the endpoint ID is confirmed.
-
----
-
-`PATCH` *check_in*
-http://localhost:8087/api/v1/reservation/check_in/{id}
-
-- This ensures that the status of the reservation given the endpoint ID is check_in.
-
----
-
-`PATCH` *check_out*
-http://localhost:8087/api/v1/reservation/check_out/{id}
-
-- This ensures that the status of the reservation given the endpoint ID is check_out.
 
 ---
 
