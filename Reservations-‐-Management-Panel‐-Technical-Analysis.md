@@ -29,7 +29,7 @@ http://localhost:8087/api/v1/reservation/available-rooms
 `GET` *findReport*
 http://localhost:8087/api/v1/reservations/reporting/dashboard
 
--This endpoint analyzes the booking data and returns a report for sales and marketing.
+- This endpoint analyzes the booking data and returns a report for sales and marketing.
 
 ---
 
@@ -85,7 +85,7 @@ http://localhost:8087/api/v1/reservation/confirm/{id}
 `PATCH` *check_in*
 http://localhost:8087/api/v1/reservation/room/{id}/check_in
 
--This ensures that the status of the booking room given the endpoint id is check_in.
+- This ensures that the status of the booking room given the endpoint id is check_in.
 
 ---
 
