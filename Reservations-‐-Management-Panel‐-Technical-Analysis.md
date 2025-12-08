@@ -75,6 +75,14 @@ http://localhost:8087/api/v1/reservation/cancel/{id}
 
 ---
 
+`PATCH` *cancel*
+http://localhost:8087/api/v1/reservation/room/{id}/cancel
+
+- Cancels the reservation for the room with the specified endpoint ID. Performs a soft delete. Sets the status to 'CANCELLED'.
+
+---
+
+
 `PATCH` *confirm*
 http://localhost:8087/api/v1/reservation/confirm/{id}
 
